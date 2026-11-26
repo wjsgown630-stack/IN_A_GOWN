@@ -1,0 +1,218 @@
+- generic [ref=f96e5]:
+  - navigation [ref=f96e6]:
+    - generic [ref=f96e7]:
+      - generic [ref=f96e8]:
+        - link "Unsplash 홈" [ref=f96e9] [cursor=pointer]:
+          - /url: /ko
+          - img "Unsplash 홈" [ref=f96e10]
+        - link "사진" [ref=f96e12] [cursor=pointer]:
+          - /url: /ko
+        - link "일러스트" [ref=f96e15] [cursor=pointer]:
+          - /url: /ko/%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8
+      - generic [ref=f96e18]:
+        - button "탐색" [ref=f96e19] [cursor=pointer]
+        - button "컬렉션" [ref=f96e22] [cursor=pointer]
+        - button "다운로드 내역" [ref=f96e25] [cursor=pointer]
+      - button "북마크" [ref=f96e29] [cursor=pointer]
+    - generic [ref=f96e32]:
+      - link "로그인 / 가입" [ref=f96e33] [cursor=pointer]:
+        - /url: /ko/%EB%A1%9C%EA%B7%B8%EC%9D%B8?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EA%25BD%2583%25EB%25AC%25B4%25EB%258A%25AC%25EA%25B0%2580-%25EC%259E%2588%25EB%258A%2594-%25EC%25A0%2591%25ED%259E%258C-%25EB%258B%25B4%25EC%259A%2594-%25ED%2581%25B4%25EB%25A1%259C%25EC%25A6%2588%25EC%2597%2585-aCtGwU0_S7s
+      - button "언어" [ref=f96e36] [cursor=pointer]
+      - button "메뉴" [ref=f96e39] [cursor=pointer]
+  - generic [ref=f96e42]:
+    - generic [ref=f96e43]:
+      - navigation [ref=f96e44]:
+        - search "사이트 전체에서 이미지 찾기" [ref=f96e46]:
+          - button "Unsplash 검색" [ref=f96e47] [cursor=pointer]
+          - combobox [ref=f96e50]:
+            - searchbox "Unsplash 검색" [ref=f96e51]
+            - listbox
+          - button "시각적 검색" [ref=f96e53] [cursor=pointer]
+        - generic [ref=f96e56]:
+          - link "Unsplash+ 구독" [ref=f96e57] [cursor=pointer]:
+            - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4
+          - link "로그인" [ref=f96e58] [cursor=pointer]:
+            - /url: /ko/%EB%A1%9C%EA%B7%B8%EC%9D%B8?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EA%25BD%2583%25EB%25AC%25B4%25EB%258A%25AC%25EA%25B0%2580-%25EC%259E%2588%25EB%258A%2594-%25EC%25A0%2591%25ED%259E%258C-%25EB%258B%25B4%25EC%259A%2594-%25ED%2581%25B4%25EB%25A1%259C%25EC%25A6%2588%25EC%2597%2585-aCtGwU0_S7s
+        - button "이미지 제출" [ref=f96e60] [cursor=pointer]
+      - generic [ref=f96e61]:
+        - generic [ref=f96e62]:
+          - banner [ref=f96e64]:
+            - generic [ref=f96e66]:
+              - link [ref=f96e67] [cursor=pointer]:
+                - /url: /ko/@santoshbayer
+              - generic [ref=f96e70]:
+                - link "Santhosh Sethumadhavan" [ref=f96e71] [cursor=pointer]:
+                  - /url: /ko/@santoshbayer
+                - link "고용 가능" [ref=f96e73] [cursor=pointer]:
+                  - /url: /ko/@santoshbayer
+            - generic [ref=f96e76]:
+              - button "북마크" [ref=f96e77] [cursor=pointer]
+              - button "컬렉션에 추가" [ref=f96e80] [cursor=pointer]
+              - button "이미지 편집" [ref=f96e83] [cursor=pointer]
+              - generic [ref=f96e87]:
+                - link "무료 다운로드" [ref=f96e88] [cursor=pointer]:
+                  - /url: https://unsplash.com/photos/aCtGwU0_S7s/download?force=true
+                - button "다운로드 크기 선택" [ref=f96e90] [cursor=pointer]
+          - button "이 이미지 확대" [ref=f96e96]:
+            - img "꽃무늬가 있는 접힌 담요 클로즈업" [ref=f96e97]
+          - generic [ref=f96e98]:
+            - generic [ref=f96e99]:
+              - generic [ref=f96e100]:
+                - generic [ref=f96e101]:
+                  - heading "조회수" [level=3] [ref=f96e102]
+                  - text: 35,639
+                - generic [ref=f96e103]:
+                  - heading "다운로드" [level=3] [ref=f96e104]
+                  - text: "97"
+              - generic [ref=f96e105]:
+                - button "이 이미지 공유" [ref=f96e106] [cursor=pointer]:
+                  - generic [ref=f96e109]: 공유
+                - button "이 이미지 관련 통계" [ref=f96e110] [cursor=pointer]:
+                  - generic [ref=f96e113]: 정보
+                - button "더 많은 작업" [ref=f96e114] [cursor=pointer]
+            - generic [ref=f96e118]:
+              - heading "꽃무늬가 있는 접힌 담요 클로즈업" [level=1] [ref=f96e120]
+              - paragraph [ref=f96e124]: Santhosh Sethumadhavan(@santoshbayer)의 이 무료 침실, 자다, 휴식 및 안락 HD 사진 다운로드
+              - generic [ref=f96e126]:
+                - generic [ref=f96e131]:
+                  - time [ref=f96e132]: 2026년 1월 18일
+                  - text: 에 게시됨
+                - button "Canon, EOS 1100D" [ref=f96e137] [cursor=pointer]
+                - generic [ref=f96e141]:
+                  - link "Unsplash 라이선스" [ref=f96e142] [cursor=pointer]:
+                    - /url: /ko/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4
+                  - text: 하에서 무료로 사용 가능
+            - generic [ref=f96e144]:
+              - link "침실" [ref=f96e145] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%B9%A8%EC%8B%A4
+              - link "자다" [ref=f96e146] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%9E%90%EB%8B%A4
+              - link "휴식" [ref=f96e147] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%ED%9C%B4%EC%8B%9D
+              - link "안락" [ref=f96e148] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%95%88%EB%9D%BD
+              - link "꽃무늬" [ref=f96e149] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EA%BD%83%EB%AC%B4%EB%8A%AC
+              - link "담요" [ref=f96e150] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EB%8B%B4%EC%9A%94
+              - link "아침 햇살" [ref=f96e151] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%95%84%EC%B9%A8-%ED%96%87%EC%82%B4
+              - link "침구" [ref=f96e152] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%B9%A8%EA%B5%AC
+              - link "휘게" [ref=f96e153] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%ED%9C%98%EA%B2%8C
+              - link "부드러운 질감" [ref=f96e154] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EB%B6%80%EB%93%9C%EB%9F%AC%EC%9A%B4-%EC%A7%88%EA%B0%90
+              - link "가정 생활" [ref=f96e155] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EA%B0%80%EC%A0%95-%EC%83%9D%ED%99%9C
+              - link "시트" [ref=f96e156] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%8B%9C%ED%8A%B8
+              - link "가정의 편안함" [ref=f96e157] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EA%B0%80%EC%A0%95%EC%9D%98-%ED%8E%B8%EC%95%88%ED%95%A8
+              - link "고무 젖꼭지" [ref=f96e158] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EA%B3%A0%EB%AC%B4-%EC%A0%96%EA%BC%AD%EC%A7%80
+        - generic [ref=f96e161]:
+          - paragraph [ref=f96e164]: iStock에서 프리미엄 관련 이미지 찾아보기 | 코드 UNSPLASH20로 20% 할인 혜택 받기
+          - generic [ref=f96e175]:
+            - heading "관련 이미지" [level=4] [ref=f96e177]
+            - generic [ref=f96e181]:
+              - generic [ref=f96e182]:
+                - figure [ref=f96e183]:
+                  - link [ref=f96e186]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EB%B9%A8%EA%B0%84%EC%83%89%EA%B3%BC-%ED%8C%8C%EB%9E%80%EC%83%89-%EC%A7%81%EB%AC%BC%EC%97%90-%ED%9D%B0%EC%83%89-%EC%A7%81%EB%AC%BC-q5UOMkEZzVM
+                    - img "빨간색과 파란색 직물에 흰색 직물" [ref=f96e187]
+                - figure [ref=f96e188]:
+                  - generic [ref=f96e190]:
+                    - link [ref=f96e191]:
+                      - /url: /ko/%EC%82%AC%EC%A7%84/%EC%A4%84%EB%AC%B4%EB%8A%AC-%EC%9D%B4%EB%B6%88%EA%B3%BC-%EB%B2%A0%EA%B0%9C%EB%A5%BC-%EC%B9%A8%EB%8C%80-%EC%9C%84%EC%97%90-%EC%98%AC%EB%A0%A4%EB%86%93%EC%95%98%EB%8B%A4-6C5wvMbW0Qk
+                      - img "줄무늬 이불과 베개를 침대 위에 올려놓았다" [ref=f96e192]
+                    - link [ref=f96e193] [cursor=pointer]:
+                      - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EC%25A4%2584%25EB%25AC%25B4%25EB%258A%25AC-%25EC%259D%25B4%25EB%25B6%2588%25EA%25B3%25BC-%25EB%25B2%25A0%25EA%25B0%259C%25EB%25A5%25BC-%25EC%25B9%25A8%25EB%258C%2580-%25EC%259C%2584%25EC%2597%2590-%25EC%2598%25AC%25EB%25A0%25A4%25EB%2586%2593%25EC%2595%2598%25EB%258B%25A4-6C5wvMbW0Qk
+                - figure [ref=f96e196]:
+                  - generic [ref=f96e198]:
+                    - link [ref=f96e199]:
+                      - /url: /ko/%EC%82%AC%EC%A7%84/%EC%B9%A8%EB%8C%80%EC%97%90%EC%84%9C-%EC%9E%90%EB%8A%94-%EB%85%B8%EB%85%84%EC%9D%98-%EB%B0%B1%EC%9D%B8-%EC%97%AC%EC%84%B1-5aTA6hD0xhE
+                      - img "침대에서 자는 노년의 백인 여성" [ref=f96e200]
+                    - link [ref=f96e201] [cursor=pointer]:
+                      - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EC%25B9%25A8%25EB%258C%2580%25EC%2597%2590%25EC%2584%259C-%25EC%259E%2590%25EB%258A%2594-%25EB%2585%25B8%25EB%2585%2584%25EC%259D%2598-%25EB%25B0%25B1%25EC%259D%25B8-%25EC%2597%25AC%25EC%2584%25B1-5aTA6hD0xhE
+                - figure [ref=f96e204]:
+                  - link [ref=f96e207]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EB%B2%A0%EA%B0%9C%EC%97%90-%EB%A8%B8%EB%A6%AC%EB%A5%BC-%EB%8C%80%EA%B3%A0-%EC%B9%A8%EB%8C%80%EC%97%90-%EB%88%84%EC%9B%8C-%EC%9E%88%EB%8A%94-%EC%82%AC%EB%9E%8C-sjDnVZHGasU
+                    - img "베개에 머리를 대고 침대에 누워 있는 사람" [ref=f96e208]
+                - figure [ref=f96e209]:
+                  - link [ref=f96e212]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EA%B0%88%EC%83%89-%EB%82%98%EB%AC%B4-%ED%85%8C%EC%9D%B4%EB%B8%94%EC%97%90-%ED%9D%B0%EC%83%89-%EC%A7%81%EB%AC%BC-ChDlnTv-WY8
+                    - img "갈색 나무 테이블에 흰색 직물" [ref=f96e213]
+                - figure [ref=f96e214]:
+                  - generic [ref=f96e216]:
+                    - link [ref=f96e217]:
+                      - /url: /ko/%EC%82%AC%EC%A7%84/%EC%A4%84%EB%AC%B4%EB%8A%AC-%EC%9D%B4%EB%B6%88%EC%9D%B4-%EB%B2%A0%EA%B0%9C%EB%A1%9C-%EC%B9%A8%EB%8C%80%EB%A5%BC-%EB%8D%AE%EA%B3%A0-%EC%9E%88%EC%8A%B5%EB%8B%88%EB%8B%A4-JKuGDIbGVkE
+                      - img "줄무늬 이불이 베개로 침대를 덮고 있습니다" [ref=f96e218]
+                    - link [ref=f96e219] [cursor=pointer]:
+                      - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EC%25A4%2584%25EB%25AC%25B4%25EB%258A%25AC-%25EC%259D%25B4%25EB%25B6%2588%25EC%259D%25B4-%25EB%25B2%25A0%25EA%25B0%259C%25EB%25A1%259C-%25EC%25B9%25A8%25EB%258C%2580%25EB%25A5%25BC-%25EB%258D%25AE%25EA%25B3%25A0-%25EC%259E%2588%25EC%258A%25B5%25EB%258B%2588%25EB%258B%25A4-JKuGDIbGVkE
+                - figure [ref=f96e222]:
+                  - generic [ref=f96e224]:
+                    - link [ref=f96e225]:
+                      - /url: /ko/%EC%82%AC%EC%A7%84/%EB%8B%B4%EC%9A%94%EB%A5%BC-%EB%8D%AE%EA%B3%A0-%EC%B9%A8%EB%8C%80%EC%97%90%EC%84%9C-%EC%9E%90%EA%B3%A0-%EC%9E%88%EB%8A%94-%EC%97%AC%EC%9E%90-uMU-nQgP_UQ
+                      - img "담요를 덮고 침대에서 자고 있는 여자" [ref=f96e226]
+                    - link [ref=f96e227] [cursor=pointer]:
+                      - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EB%258B%25B4%25EC%259A%2594%25EB%25A5%25BC-%25EB%258D%25AE%25EA%25B3%25A0-%25EC%25B9%25A8%25EB%258C%2580%25EC%2597%2590%25EC%2584%259C-%25EC%259E%2590%25EA%25B3%25A0-%25EC%259E%2588%25EB%258A%2594-%25EC%2597%25AC%25EC%259E%2590-uMU-nQgP_UQ
+              - generic [ref=f96e230]:
+                - figure [ref=f96e231]:
+                  - link [ref=f96e234]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%ED%9D%B0%EC%83%89-%EC%84%AC%EC%9C%A0%EC%97%90-%ED%9A%8C%EC%83%89-%EC%84%AC%EC%9C%A0-LibR6Mtrlh0
+                    - img "흰색 섬유에 회색 섬유" [ref=f96e235]
+                - figure [ref=f96e236]:
+                  - link [ref=f96e239]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EC%B9%A8%EB%8C%80%EC%97%90-%EB%B2%A0%EA%B0%9C-44nF0LyGryI
+                    - img "침대에 베개" [ref=f96e240]
+                - figure [ref=f96e241]:
+                  - link [ref=f96e244]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%ED%9D%B0%EC%83%89%EA%B3%BC-%ED%9A%8C%EC%83%89-%EC%A4%84%EB%AC%B4%EB%8A%AC-%EC%84%AC%EC%9C%A0-utx4jPb9Kj4
+                    - img "흰색과 회색 줄무늬 섬유" [ref=f96e245]
+                - figure [ref=f96e246]:
+                  - generic [ref=f96e248]:
+                    - link [ref=f96e249]:
+                      - /url: /ko/%EC%82%AC%EC%A7%84/%EC%A3%BC%EB%A6%84%EC%A7%84-%EA%B0%88%EC%83%89%EA%B3%BC-%EC%A4%84%EB%AC%B4%EB%8A%AC-%EC%B9%A8%EA%B5%AC%EC%9D%98-%ED%81%B4%EB%A1%9C%EC%A6%88%EC%97%85-4TT00GxpB90
+                      - img "주름진 갈색과 줄무늬 침구의 클로즈업" [ref=f96e250]
+                    - link [ref=f96e251] [cursor=pointer]:
+                      - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EC%25A3%25BC%25EB%25A6%2584%25EC%25A7%2584-%25EA%25B0%2588%25EC%2583%2589%25EA%25B3%25BC-%25EC%25A4%2584%25EB%25AC%25B4%25EB%258A%25AC-%25EC%25B9%25A8%25EA%25B5%25AC%25EC%259D%2598-%25ED%2581%25B4%25EB%25A1%259C%25EC%25A6%2588%25EC%2597%2585-4TT00GxpB90
+                - figure [ref=f96e254]:
+                  - link [ref=f96e257]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%ED%9D%B0%EC%83%89-%EC%8B%9C%ED%8A%B8-%EC%98%86%EC%97%90-%ED%9A%8C%EC%83%89-%EC%9D%98%EB%A5%98-0eyTKhre-cQ
+                    - img "흰색 시트 옆에 회색 의류" [ref=f96e258]
+                - figure [ref=f96e259]:
+                  - link [ref=f96e262]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EC%A0%95%EB%8F%88%EB%90%98%EC%A7%80-%EC%95%8A%EC%9D%80-%EC%B9%A8%EB%8C%80-%EC%9C%84%EB%A1%9C-%ED%96%87%EB%B9%9B%EC%9D%B4-%EC%8F%9F%EC%95%84%EC%A0%B8-%EB%93%A4%EC%96%B4%EC%98%B5%EB%8B%88%EB%8B%A4-jTS-eCP7iI4
+                    - img "정돈되지 않은 침대 위로 햇빛이 쏟아져 들어옵니다" [ref=f96e263]
+              - generic [ref=f96e264]:
+                - figure [ref=f96e265]:
+                  - link [ref=f96e268]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%ED%9D%B0-%EB%8B%B4%EC%9A%94%EC%9D%98-%EA%B7%BC%EC%A0%91-%EC%B4%AC%EC%98%81-%EC%82%AC%EC%A7%84-RnR12I78SFo
+                    - img "흰 담요의 근접 촬영 사진" [ref=f96e269]
+                - figure [ref=f96e270]:
+                  - link [ref=f96e273]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EC%96%B4%EB%91%90%EC%9A%B4-%EB%B0%A9%EC%97%90%EC%84%9C-%EB%A7%8C%EB%93%A4%EC%96%B4%EC%A7%80%EC%A7%80-%EC%95%8A%EC%9D%80-%EC%B9%A8%EB%8C%80-aPm41BhiW6c
+                    - img "어두운 방에서 만들어지지 않은 침대" [ref=f96e274]
+                - figure [ref=f96e275]:
+                  - link [ref=f96e278]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EC%86%8C%ED%8C%8C%EC%97%90-%EA%B5%AC%EA%B2%A8%EC%A7%84-%EB%8B%B4%EC%9A%94%EC%9D%98-%ED%9A%8C%EC%83%89%EC%A1%B0-%EC%82%AC%EC%A7%84-Dfl6S3PIUvg
+                    - img "소파에 구겨진 담요의 회색조 사진" [ref=f96e279]
+                - figure [ref=f96e280]:
+                  - link [ref=f96e283]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EB%B9%A8%EA%B0%84-%EC%BB%A4%ED%8A%BC%EC%9D%B4-%EC%B3%90%EC%A7%84-%EC%96%B4%EB%91%90%EC%9A%B4-%EB%B0%A9%EC%9D%98-%EC%A0%95%EB%8F%88%EB%90%98%EC%A7%80-%EC%95%8A%EC%9D%80-%EC%B9%A8%EB%8C%80-QK-CyUOsEPE
+                    - img "빨간 커튼이 쳐진 어두운 방의 정돈되지 않은 침대" [ref=f96e284]
+                - figure [ref=f96e285]:
+                  - link [ref=f96e288]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%B2%A0%EB%93%9C%EC%8A%A4%ED%94%84%EB%A0%88%EB%93%9C-YYHWa4He1JM
+                    - img "화이트 베드스프레드" [ref=f96e289]
+                - figure [ref=f96e290]:
+                  - link [ref=f96e293]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EC%B9%A8%EB%8C%80-%EB%A6%B0%EB%84%A8%EC%9D%98-%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%8A%A4%EC%BC%80%EC%9D%BC-%EC%82%AC%EC%A7%84-pJMQMd4NucU
+                    - img "침대 린넨의 그레이스케일 사진" [ref=f96e294]
+                - figure [ref=f96e295]:
+                  - link [ref=f96e298]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EC%B9%A8%EB%8C%80-%EC%8B%9C%ED%8A%B8%EC%97%90-%EB%B8%94%EB%9E%99-%EA%B8%B4%ED%8C%94-%EC%85%94%EC%B8%A0-DB1FvoJW0L4
+                    - img "침대 시트에 블랙 긴팔 셔츠" [ref=f96e299]
+    - generic:
+      - region "Notifications"

@@ -1,0 +1,181 @@
+- generic [ref=f38e4]:
+  - navigation [ref=f38e5]:
+    - generic [ref=f38e6]:
+      - generic [ref=f38e7]:
+        - link "Unsplash 홈" [ref=f38e8] [cursor=pointer]:
+          - /url: /ko
+          - img "Unsplash 홈" [ref=f38e9]
+        - link "사진" [ref=f38e11] [cursor=pointer]:
+          - /url: /ko
+        - link "일러스트" [ref=f38e14] [cursor=pointer]:
+          - /url: /ko/%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8
+      - generic [ref=f38e17]:
+        - button "탐색" [ref=f38e18] [cursor=pointer]
+        - button "컬렉션" [ref=f38e21] [cursor=pointer]
+        - button "다운로드 내역" [ref=f38e24] [cursor=pointer]
+      - button "북마크" [ref=f38e28] [cursor=pointer]
+    - generic [ref=f38e31]:
+      - link "로그인 / 가입" [ref=f38e32] [cursor=pointer]:
+        - /url: /ko/%EB%A1%9C%EA%B7%B8%EC%9D%B8?referrer=%2Fko%2Fs%2F%25EC%2582%25AC%25EC%25A7%2584%2Fquilt-texture
+      - button "언어" [ref=f38e35] [cursor=pointer]
+      - button "메뉴" [ref=f38e38] [cursor=pointer]
+  - generic [ref=f38e41]:
+    - generic [ref=f38e42]:
+      - navigation [ref=f38e43]:
+        - search "사이트 전체에서 이미지 찾기" [ref=f38e45]:
+          - button "Unsplash 검색" [ref=f38e46] [cursor=pointer]
+          - combobox [ref=f38e49]:
+            - searchbox "Unsplash 검색" [ref=f38e50]: quilt texture
+            - listbox
+          - button "삭제" [ref=f38e51] [cursor=pointer]
+          - button "시각적 검색" [ref=f38e56] [cursor=pointer]
+        - generic [ref=f38e59]:
+          - link "Unsplash+ 구독" [ref=f38e60] [cursor=pointer]:
+            - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4
+          - link "로그인" [ref=f38e61] [cursor=pointer]:
+            - /url: /ko/%EB%A1%9C%EA%B7%B8%EC%9D%B8?referrer=%2Fko%2Fs%2F%25EC%2582%25AC%25EC%25A7%2584%2Fquilt-texture
+        - button "이미지 제출" [ref=f38e63] [cursor=pointer]
+      - generic [ref=f38e64]:
+        - generic [ref=f38e70]:
+          - list [ref=f38e71]:
+            - listitem [ref=f38e72]:
+              - link "사진 5.2천":
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/quilt-texture
+                - text: 사진
+                - generic: 5.2천
+            - listitem [ref=f38e73]:
+              - link "일러스트 553" [ref=f38e74] [cursor=pointer]:
+                - /url: /ko/s/%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8/quilt-texture
+                - text: 일러스트
+                - generic [ref=f38e77]: "553"
+            - listitem [ref=f38e78]:
+              - button "더 보기" [ref=f38e79] [cursor=pointer]
+          - generic [ref=f38e82]:
+            - button "라이선스" [ref=f38e83] [cursor=pointer]
+            - button "방향" [ref=f38e89] [cursor=pointer]
+            - button "정렬 기준 관련성" [ref=f38e95] [cursor=pointer]
+        - generic [ref=f38e101]:
+          - heading "Quilt texture" [level=1] [ref=f38e103]
+          - generic [ref=f38e107]:
+            - link "퀼트" [ref=f38e109] [cursor=pointer]:
+              - /url: /ko/s/%EC%82%AC%EC%A7%84/%ED%80%BC%ED%8A%B8
+            - link "텍스처" [ref=f38e111] [cursor=pointer]:
+              - /url: /ko/s/%EC%82%AC%EC%A7%84/%ED%85%8D%EC%8A%A4%EC%B2%98
+            - link "직물" [ref=f38e113] [cursor=pointer]:
+              - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%A7%81%EB%AC%BC
+            - link "무늬" [ref=f38e115] [cursor=pointer]:
+              - /url: /ko/s/%EC%82%AC%EC%A7%84/%EB%AC%B4%EB%8A%AC
+            - link "손으로 만든" [ref=f38e117] [cursor=pointer]:
+              - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%86%90%EC%9C%BC%EB%A1%9C-%EB%A7%8C%EB%93%A0
+            - link "회색" [ref=f38e119] [cursor=pointer]:
+              - /url: /ko/s/%EC%82%AC%EC%A7%84/%ED%9A%8C%EC%83%89
+            - link "주름" [ref=f38e121] [cursor=pointer]:
+              - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%A3%BC%EB%A6%84
+            - link "배경" [ref=f38e123] [cursor=pointer]:
+              - /url: /ko/s/%EC%82%AC%EC%A7%84/%EB%B0%B0%EA%B2%BD
+            - link "장식" [ref=f38e125] [cursor=pointer]:
+              - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%9E%A5%EC%8B%9D
+            - link "질감" [ref=f38e127] [cursor=pointer]:
+              - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%A7%88%EA%B0%90
+            - link "추상적인" [ref=f38e129] [cursor=pointer]:
+              - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%B6%94%EC%83%81%EC%A0%81%EC%9D%B8
+            - link "화려한" [ref=f38e131] [cursor=pointer]:
+              - /url: /ko/s/%EC%82%AC%EC%A7%84/%ED%99%94%EB%A0%A4%ED%95%9C
+        - generic [ref=f38e133]:
+          - generic [ref=f38e137]:
+            - generic [ref=f38e138]:
+              - figure [ref=f38e139]:
+                - link [ref=f38e142]:
+                  - /url: /ko/%EC%82%AC%EC%A7%84/%ED%9D%B0%EC%83%89-%ED%91%9C%EB%A9%B4%EC%9D%98-%ED%81%B4%EB%A1%9C%EC%A6%88%EC%97%85-PwP3z2_9GUg
+                  - img "흰색 표면의 클로즈업" [ref=f38e143]
+              - figure [ref=f38e144]:
+                - link [ref=f38e147]:
+                  - /url: /ko/%EC%82%AC%EC%A7%84/%EC%B9%A8%EB%8C%80%EC%97%90%EC%84%9C-%EC%9D%B4%EB%B6%88%EC%9D%98-%ED%81%B4%EB%A1%9C%EC%A6%88%EC%97%85-F-byi_8ekJc
+                  - img "침대에서 이불의 클로즈업" [ref=f38e148]
+              - figure [ref=f38e149]:
+                - link [ref=f38e152]:
+                  - /url: /ko/%EC%82%AC%EC%A7%84/%EC%B9%A8%EB%8C%80%EC%97%90-%ED%99%94%EB%A0%A4%ED%95%9C-%EC%9D%B4%EB%B6%88%EC%9D%98-%ED%81%B4%EB%A1%9C%EC%A6%88%EC%97%85-eZheOlnvqcc
+                  - img "침대에 화려한 이불의 클로즈업" [ref=f38e153]
+              - figure [ref=f38e154]:
+                - link [ref=f38e157]:
+                  - /url: /ko/%EC%82%AC%EC%A7%84/%ED%8C%8C%EB%9E%80%EC%83%89%EA%B3%BC-%ED%9D%B0%EC%83%89-%EA%BD%83-%EC%84%AC%EC%9C%A0-GlZxtxb8waw
+                  - img "파란색과 흰색 꽃 섬유" [ref=f38e158]
+              - figure [ref=f38e159]:
+                - link [ref=f38e162]:
+                  - /url: /ko/%EC%82%AC%EC%A7%84/%EB%B2%A0%EC%9D%B4%EC%A7%80%EC%83%89-%ED%83%80%EC%9D%BC-%EB%B2%BD%EC%9D%84-%ED%81%B4%EB%A1%9C%EC%A6%88%EC%97%85%ED%95%9C-%EB%AA%A8%EC%8A%B5-itgrxk0WlLg
+                  - img "베이지색 타일 벽을 클로즈업한 모습" [ref=f38e163]
+              - figure [ref=f38e164]:
+                - link [ref=f38e167]:
+                  - /url: /ko/%EC%82%AC%EC%A7%84/%ED%8C%A8%ED%84%B4%EC%9D%B4%EC%9E%88%EB%8A%94-%EC%A7%84%ED%95%9C-%ED%8C%8C%EB%9E%80%EC%83%89-%EB%B0%B0%EA%B2%BD-aYz6jx7T7Kk
+                  - img "패턴이있는 진한 파란색 배경" [ref=f38e168]
+              - figure [ref=f38e169]:
+                - link [ref=f38e172]:
+                  - /url: /ko/%EC%82%AC%EC%A7%84/%EB%B6%84%ED%99%8D%EC%83%89-%ED%8C%8C%EB%9E%80%EC%83%89-%EC%A4%84%EB%AC%B4%EB%8A%AC-%EC%B2%9C-%EC%82%AC%EA%B0%81%ED%98%95%EC%9D%B4-%EB%93%A4%EC%96%B4%EA%B0%84-%ED%8C%A8%EC%B9%98%EC%9B%8C%ED%81%AC-%ED%80%BC%ED%8A%B8-GB-EdfDNO1k
+                  - img "분홍색, 파란색, 줄무늬 천 사각형이 들어간 패치워크 퀼트" [ref=f38e173]
+              - figure [ref=f38e174]:
+                - link [ref=f38e177]:
+                  - /url: /ko/%EC%82%AC%EC%A7%84/%EB%82%98%EB%AC%B4-%EB%82%9C%EA%B0%84-%EC%9C%84%EC%97%90-%EB%93%9C%EB%A6%AC%EC%9B%8C%EC%A7%84-%EB%8B%A4%EC%B1%84%EB%A1%9C%EC%9A%B4-%EC%B2%B4%ED%81%AC-%EB%AC%B4%EB%8A%AC-%EC%9D%B4%EB%B6%88-eL4YfBWLcWc
+                  - img "나무 난간 위에 드리워진 다채로운 체크 무늬 이불" [ref=f38e178]
+            - generic [ref=f38e179]:
+              - figure [ref=f38e180]:
+                - link [ref=f38e183]:
+                  - /url: /ko/%EC%82%AC%EC%A7%84/%EB%8B%A4%EC%96%91%ED%95%9C-%EC%83%89%EC%83%81%EC%9D%98-%EC%9D%B4%EB%B6%88-%ED%81%B4%EB%A1%9C%EC%A6%88%EC%97%85-J--CDppdkFU
+                  - img "다양한 색상의 이불 클로즈업" [ref=f38e184]
+              - figure [ref=f38e185]:
+                - link [ref=f38e188]:
+                  - /url: /ko/%EC%82%AC%EC%A7%84/%EC%B9%A8%EB%8C%80%EC%97%90-%ED%99%94%EB%A0%A4%ED%95%9C-%EC%9D%B4%EB%B6%88%EC%9D%98-%ED%81%B4%EB%A1%9C%EC%A6%88%EC%97%85-zrqWzK9fm3Q
+                  - img "침대에 화려한 이불의 클로즈업" [ref=f38e189]
+              - figure [ref=f38e190]:
+                - link [ref=f38e193]:
+                  - /url: /ko/%EC%82%AC%EC%A7%84/%ED%9A%8C%EC%83%89%EA%B3%BC-%EB%85%B9%EC%83%89-%EC%A7%81%EB%AC%BC-PU4sOcNnYj8
+                  - img "회색과 녹색 직물" [ref=f38e194]
+              - figure [ref=f38e195]:
+                - link [ref=f38e198]:
+                  - /url: /ko/%EC%82%AC%EC%A7%84/%ED%9D%B0%EC%83%89%EA%B3%BC-%EA%B2%80%EC%9D%80%EC%83%89-%EC%A7%80%EC%97%AD-%EA%B9%94%EA%B0%9C%EA%B0%80-%EC%9E%88%EB%8A%94-%EA%B0%88%EC%83%89%EA%B3%BC-%EA%B2%80%EC%9D%80%EC%83%89-%EC%A7%80%EC%97%AD-%EA%B9%94%EA%B0%9C-2kK0CLZmNjc
+                  - img "흰색과 검은색 지역 깔개가 있는 갈색과 검은색 지역 깔개" [ref=f38e199]
+              - figure [ref=f38e200]:
+                - link [ref=f38e203]:
+                  - /url: /ko/%EC%82%AC%EC%A7%84/%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%B8%94%EB%A3%A8%EC%99%80-%EB%A0%88%EB%93%9C-%ED%85%8D%EC%8A%A4%ED%83%80%EC%9D%BC-1ladsTZC_vA
+                  - img "화이트 블루와 레드 텍스타일" [ref=f38e204]
+              - figure [ref=f38e205]:
+                - link [ref=f38e208]:
+                  - /url: /ko/%EC%82%AC%EC%A7%84/%EA%B7%B8-%EC%9C%84%EC%97%90-%ED%95%98%EC%96%80-%EC%9D%B4%EB%B6%88%EC%9D%B4-%EA%B9%94%EB%A6%B0-%EC%B9%A8%EB%8C%80-uXoNzNHKbAE
+                  - img "그 위에 하얀 이불이 깔린 침대" [ref=f38e209]
+              - figure [ref=f38e210]:
+                - link [ref=f38e213]:
+                  - /url: /ko/%EC%82%AC%EC%A7%84/%ED%9D%B0%EC%83%89-%EC%8B%9C%ED%8A%B8%EA%B0%80-%EC%9E%88%EB%8A%94-%EC%B9%A8%EB%8C%80%EC%9D%98-%ED%9D%90%EB%A6%BF%ED%95%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-UyZwKDfITb8
+                  - img "흰색 시트가 있는 침대의 흐릿한 이미지" [ref=f38e214]
+            - generic [ref=f38e215]:
+              - contentinfo [ref=f38e219]:
+                - generic [ref=f38e220]: –– ––– ––– –– ––– – ––– ––– –––– – – –– ––– – – ––– –– –– –––– ––
+                - generic [ref=f38e226] [cursor=pointer]
+              - figure [ref=f38e227]:
+                - link [ref=f38e230]:
+                  - /url: /ko/%EC%82%AC%EC%A7%84/%ED%99%94%EC%9D%B4%ED%8A%B8-%EC%B9%B4%ED%8E%AB%EC%9D%84-%ED%81%B4%EB%A1%9C%EC%A6%88%EC%97%85%ED%95%9C-%EB%AA%A8%EC%8A%B5-kBUk1MhDuys
+                  - img "화이트 카펫을 클로즈업한 모습" [ref=f38e231]
+              - figure [ref=f38e232]:
+                - link [ref=f38e235]:
+                  - /url: /ko/%EC%82%AC%EC%A7%84/%EB%85%B9%EC%83%89%EA%B3%BC-%EB%B2%A0%EC%9D%B4%EC%A7%80-%EC%83%89-%EA%BD%83-%EC%A7%81%EB%AC%BC-X0xTKNxFl_s
+                  - img "녹색과 베이지 색 꽃 직물" [ref=f38e236]
+              - figure [ref=f38e237]:
+                - link [ref=f38e240]:
+                  - /url: /ko/%EC%82%AC%EC%A7%84/%EA%B2%80%EC%9D%80%EC%83%89-%EC%B2%9C-%ED%85%8D%EC%8A%A4%EC%B2%98%EC%9D%98-%ED%81%B4%EB%A1%9C%EC%A6%88%EC%97%85-bH1X0C-H4ww
+                  - img "검은색 천 텍스처의 클로즈업" [ref=f38e241]
+              - figure [ref=f38e242]:
+                - link [ref=f38e245]:
+                  - /url: /ko/%EC%82%AC%EC%A7%84/%EB%85%B9%EC%83%89%EA%B3%BC-%ED%9D%B0%EC%83%89-%ED%80%BC%ED%8A%B8%EC%9D%98-%ED%81%B4%EB%A1%9C%EC%A6%88%EC%97%85-PvncdLTCXJ4
+                  - img "녹색과 흰색 퀼트의 클로즈업" [ref=f38e246]
+              - figure [ref=f38e247]:
+                - link [ref=f38e250]:
+                  - /url: /ko/%EC%82%AC%EC%A7%84/%EB%82%98%EB%AC%B4-%ED%98%84%EA%B4%80-%EB%82%9C%EA%B0%84-%EC%9C%84%EC%97%90-%EA%B1%B8%EC%B3%90%EC%A7%84-%ED%80%BC%ED%8A%B8-__8x91-ji54
+                  - img "나무 현관 난간 위에 걸쳐진 퀼트" [ref=f38e251]
+          - heading "iStock에서 프리미엄 이미지 찾아보기 | 지금 바로 할인 요청하기" [level=2] [ref=f38e255]:
+            - text: iStock에서 프리미엄 이미지 찾아보기
+            - generic [ref=f38e256]: "| 지금 바로 할인 요청하기"
+          - button "더 로드" [ref=f38e270] [cursor=pointer]
+          - generic [ref=f38e271]:
+            - link [ref=f38e272] [cursor=pointer]:
+              - /url: /ko
+            - paragraph [ref=f38e275]: 멋진 것을 만들어 보세요
+    - generic:
+      - region "Notifications"

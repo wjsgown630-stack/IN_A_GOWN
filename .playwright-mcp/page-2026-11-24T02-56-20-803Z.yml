@@ -1,0 +1,216 @@
+- generic [ref=f101e5]:
+  - navigation [ref=f101e6]:
+    - generic [ref=f101e7]:
+      - generic [ref=f101e8]:
+        - link "Unsplash 홈" [ref=f101e9] [cursor=pointer]:
+          - /url: /ko
+          - img "Unsplash 홈" [ref=f101e10]
+        - link "사진" [ref=f101e12] [cursor=pointer]:
+          - /url: /ko
+        - link "일러스트" [ref=f101e15] [cursor=pointer]:
+          - /url: /ko/%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8
+      - generic [ref=f101e18]:
+        - button "탐색" [ref=f101e19] [cursor=pointer]
+        - button "컬렉션" [ref=f101e22] [cursor=pointer]
+        - button "다운로드 내역" [ref=f101e25] [cursor=pointer]
+      - button "북마크" [ref=f101e29] [cursor=pointer]
+    - generic [ref=f101e32]:
+      - link "로그인 / 가입" [ref=f101e33] [cursor=pointer]:
+        - /url: /ko/%EB%A1%9C%EA%B7%B8%EC%9D%B8?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25ED%2594%2584%25EB%25A1%259C%25EC%258A%25A4%25ED%258C%2585-%25EC%25BC%2580%25EC%259D%25B4%25ED%2581%25AC%25EC%2597%2590-%25ED%258C%258C%25EC%259D%25B4%25ED%2594%2584-%25ED%2594%2584%25EB%25A1%259C%25EC%258A%25A4%25ED%258C%2585%25EC%259D%2584-%25EC%2596%25B9%25EC%259D%2580-%25ED%2581%25B4%25EB%25A1%259C%25EC%25A6%2588%25EC%2597%2585-f8jyX-dTSNE
+      - button "언어" [ref=f101e36] [cursor=pointer]
+      - button "메뉴" [ref=f101e39] [cursor=pointer]
+  - generic [ref=f101e42]:
+    - generic [ref=f101e43]:
+      - navigation [ref=f101e44]:
+        - search "사이트 전체에서 이미지 찾기" [ref=f101e46]:
+          - button "Unsplash 검색" [ref=f101e47] [cursor=pointer]
+          - combobox [ref=f101e50]:
+            - searchbox "Unsplash 검색" [ref=f101e51]
+            - listbox
+          - button "시각적 검색" [ref=f101e53] [cursor=pointer]
+        - generic [ref=f101e56]:
+          - link "Unsplash+ 구독" [ref=f101e57] [cursor=pointer]:
+            - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4
+          - link "로그인" [ref=f101e58] [cursor=pointer]:
+            - /url: /ko/%EB%A1%9C%EA%B7%B8%EC%9D%B8?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25ED%2594%2584%25EB%25A1%259C%25EC%258A%25A4%25ED%258C%2585-%25EC%25BC%2580%25EC%259D%25B4%25ED%2581%25AC%25EC%2597%2590-%25ED%258C%258C%25EC%259D%25B4%25ED%2594%2584-%25ED%2594%2584%25EB%25A1%259C%25EC%258A%25A4%25ED%258C%2585%25EC%259D%2584-%25EC%2596%25B9%25EC%259D%2580-%25ED%2581%25B4%25EB%25A1%259C%25EC%25A6%2588%25EC%2597%2585-f8jyX-dTSNE
+        - button "이미지 제출" [ref=f101e60] [cursor=pointer]
+      - generic [ref=f101e61]:
+        - generic [ref=f101e62]:
+          - banner [ref=f101e64]:
+            - generic [ref=f101e66]:
+              - link [ref=f101e67] [cursor=pointer]:
+                - /url: /ko/@gennady107
+              - generic [ref=f101e70]:
+                - link "Gennady Zakharin" [ref=f101e71] [cursor=pointer]:
+                  - /url: /ko/@gennady107
+                - link "gennady107" [ref=f101e73] [cursor=pointer]:
+                  - /url: /ko/@gennady107
+            - generic [ref=f101e74]:
+              - button "북마크" [ref=f101e75] [cursor=pointer]
+              - button "컬렉션에 추가" [ref=f101e78] [cursor=pointer]
+              - button "이미지 편집" [ref=f101e81] [cursor=pointer]
+              - generic [ref=f101e85]:
+                - link "무료 다운로드" [ref=f101e86] [cursor=pointer]:
+                  - /url: https://unsplash.com/photos/f8jyX-dTSNE/download?force=true
+                - button "다운로드 크기 선택" [ref=f101e88] [cursor=pointer]
+          - button "이 이미지 확대" [ref=f101e94]:
+            - img "프로스팅 케이크에 파이프 프로스팅을 얹은 클로즈업" [ref=f101e95]
+          - generic [ref=f101e96]:
+            - generic [ref=f101e97]:
+              - generic [ref=f101e98]:
+                - generic [ref=f101e99]:
+                  - heading "조회수" [level=3] [ref=f101e100]
+                  - text: 8,933
+                - generic [ref=f101e101]:
+                  - heading "다운로드" [level=3] [ref=f101e102]
+                  - text: "101"
+              - generic [ref=f101e103]:
+                - button "이 이미지 공유" [ref=f101e104] [cursor=pointer]:
+                  - generic [ref=f101e107]: 공유
+                - button "이 이미지 관련 통계" [ref=f101e108] [cursor=pointer]:
+                  - generic [ref=f101e111]: 정보
+                - button "더 많은 작업" [ref=f101e112] [cursor=pointer]
+            - generic [ref=f101e116]:
+              - heading "프로스팅 케이크에 파이프 프로스팅을 얹은 클로즈업" [level=1] [ref=f101e118]
+              - paragraph [ref=f101e122]: Gennady Zakharin(@gennady107)의 이 무료 생일, 파티, 케이크 및 축하 HD 사진 다운로드
+              - generic [ref=f101e124]:
+                - generic [ref=f101e129]:
+                  - time [ref=f101e130]: 2026년 3월 13일
+                  - text: 에 게시됨
+                - button "NIKON CORPORATION, NIKON D3500" [ref=f101e135] [cursor=pointer]
+                - generic [ref=f101e139]:
+                  - link "Unsplash 라이선스" [ref=f101e140] [cursor=pointer]:
+                    - /url: /ko/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4
+                  - text: 하에서 무료로 사용 가능
+            - generic [ref=f101e142]:
+              - link "생일" [ref=f101e143] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%83%9D%EC%9D%BC
+              - link "파티" [ref=f101e144] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%ED%8C%8C%ED%8B%B0
+              - link "케이크" [ref=f101e145] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%BC%80%EC%9D%B4%ED%81%AC
+              - link "축하" [ref=f101e146] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%B6%95%ED%95%98
+              - link "빵집" [ref=f101e147] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EB%B9%B5%EC%A7%91
+              - link "디저트" [ref=f101e148] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EB%94%94%EC%A0%80%ED%8A%B8
+              - link "달다" [ref=f101e149] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EB%8B%AC%EB%8B%A4
+              - link "구운 식품" [ref=f101e150] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EA%B5%AC%EC%9A%B4-%EC%8B%9D%ED%92%88
+              - link "과자" [ref=f101e151] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EA%B3%BC%EC%9E%90
+              - link "바닐라 케이크" [ref=f101e152] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EB%B0%94%EB%8B%90%EB%9D%BC-%EC%BC%80%EC%9D%B4%ED%81%AC
+              - link "설탕을 입힘" [ref=f101e153] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%84%A4%ED%83%95%EC%9D%84-%EC%9E%85%ED%9E%98
+              - link "만든" [ref=f101e154] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EB%A7%8C%EB%93%A0
+              - link "버터 크림" [ref=f101e155] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EB%B2%84%ED%84%B0-%ED%81%AC%EB%A6%BC
+        - generic [ref=f101e158]:
+          - paragraph [ref=f101e161]: iStock에서 프리미엄 관련 이미지 찾아보기 | 코드 UNSPLASH20로 20% 할인 혜택 받기
+          - generic [ref=f101e172]:
+            - heading "관련 이미지" [level=4] [ref=f101e174]
+            - generic [ref=f101e178]:
+              - generic [ref=f101e179]:
+                - figure [ref=f101e180]:
+                  - link [ref=f101e183]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EC%B4%88%EC%BD%9C%EB%A6%BF-%EC%A1%B0%EA%B0%81%EC%9D%B4-%EB%BF%8C%EB%A0%A4%EC%A7%84-%ED%94%84%EB%A1%9C%EC%8A%A4%ED%8B%B0%EB%93%9C-%EC%BC%80%EC%9D%B4%ED%81%AC-%ED%81%B4%EB%A1%9C%EC%A6%88%EC%97%85-Mk8PE8Ub404
+                    - img "초콜릿 조각이 뿌려진 프로스티드 케이크 클로즈업" [ref=f101e184]
+                - figure [ref=f101e185]:
+                  - link [ref=f101e188]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EB%B9%A8%EA%B0%84-%EC%86%8C%EC%8A%A4%EB%A5%BC-%EA%B3%81%EB%93%A4%EC%9D%B8-%EC%9D%8C%EC%8B%9D-%EC%A0%91%EC%8B%9C-%ED%81%B4%EB%A1%9C%EC%A6%88%EC%97%85-CEOfckJfsAI
+                    - img "빨간 소스를 곁들인 음식 접시 클로즈업" [ref=f101e189]
+                - figure [ref=f101e190]:
+                  - link [ref=f101e193]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%9C%84%EC%97%90-%ED%81%AC%EB%A6%BC%EC%9D%84-%EC%B1%84%EC%9A%B4-%EC%9C%A0%EB%A6%AC-%EA%B7%B8%EB%A6%87-UC2x8EktH3U
+                    - img "테이블 위에 크림을 채운 유리 그릇" [ref=f101e194]
+                - figure [ref=f101e195]:
+                  - link [ref=f101e198]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%ED%9D%B0%EC%83%89-%EC%84%B8%EB%9D%BC%EB%AF%B9-%EC%A0%91%EC%8B%9C%EC%97%90-%ED%9D%B0%EC%83%89-%EC%9E%A5%EC%8B%9D-%EB%8D%AE%EC%9D%B8-%EC%BC%80%EC%9D%B4%ED%81%AC-KH2GlSFQ1hc
+                    - img "흰색 세라믹 접시에 흰색 장식 덮인 케이크" [ref=f101e199]
+                - figure [ref=f101e200]:
+                  - link [ref=f101e203]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%ED%99%94%EC%9D%B4%ED%8A%B8-%EC%BC%80%EC%9D%B4%ED%81%AC-%EC%9C%84%EC%97%90-%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC-3%EA%B0%9C-%EC%96%B9%EA%B8%B0-k-AFeHkNmws
+                    - img "화이트 케이크 위에 라즈베리 3개 얹기" [ref=f101e204]
+                - figure [ref=f101e205]:
+                  - link [ref=f101e208]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%ED%9D%B0%EC%83%89-%EC%84%B8%EB%9D%BC%EB%AF%B9-%EC%A0%91%EC%8B%9C%EC%97%90-%ED%9D%B0%EC%83%89-%EC%9E%A5%EC%8B%9D%EC%9D%B4-%EC%9E%88%EB%8A%94-%ED%9D%B0%EC%83%89-%EC%BC%80%EC%9D%B4%ED%81%AC-vbRK2g9cv_I
+                    - img "흰색 세라믹 접시에 흰색 장식이 있는 흰색 케이크" [ref=f101e209]
+              - generic [ref=f101e210]:
+                - figure [ref=f101e211]:
+                  - link [ref=f101e214]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EC%A0%91%EC%8B%9C%EC%97%90%EC%84%9C-%EC%A3%BC%EA%B1%B1%EC%9C%BC%EB%A1%9C-%EB%93%A4%EC%96%B4-%EC%98%AC%EB%A6%AC%EB%8A%94-%ED%81%AC%EB%A6%BC-qN6Z4nI1L6w
+                    - img "금속 주걱이 접시에서 흰 크림 한 스쿱을 들어 올리고 있었다" [ref=f101e215]
+                - figure [ref=f101e216]:
+                  - generic [ref=f101e218]:
+                    - link [ref=f101e219]:
+                      - /url: /ko/%EC%82%AC%EC%A7%84/%EA%B7%B8%EB%A6%87%EC%97%90-%EC%86%8C%EC%9A%A9%EB%8F%8C%EC%9D%B4%EC%B9%98%EB%8A%94-%ED%81%AC%EB%A6%BC%EC%83%89-%EB%85%B8%EB%9E%80%EC%83%89-%ED%94%84%EB%A1%9C%EC%8A%A4%ED%8C%85-7HqnfJ1_mMQ
+                      - img "그릇에 소용돌이치는 크림색 노란색 프로스팅" [ref=f101e220]
+                    - link [ref=f101e221] [cursor=pointer]:
+                      - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EA%25B7%25B8%25EB%25A6%2587%25EC%2597%2590-%25EC%2586%258C%25EC%259A%25A9%25EB%258F%258C%25EC%259D%25B4%25EC%25B9%2598%25EB%258A%2594-%25ED%2581%25AC%25EB%25A6%25BC%25EC%2583%2589-%25EB%2585%25B8%25EB%259E%2580%25EC%2583%2589-%25ED%2594%2584%25EB%25A1%259C%25EC%258A%25A4%25ED%258C%2585-7HqnfJ1_mMQ
+                - figure [ref=f101e224]:
+                  - generic [ref=f101e226]:
+                    - link [ref=f101e227]:
+                      - /url: /ko/%EC%82%AC%EC%A7%84/%ED%9C%98%ED%95%91%ED%81%AC%EB%A6%BC-%EB%93%A4%EC%96%B4%EA%B0%84-%EC%BB%A4%ED%94%BC-%EB%A8%B8%EA%B7%B8%EC%9E%94-RDQbwl8LAAo
+                      - img "휘핑크림과 계피 가루가 얹힌 커피 한 잔" [ref=f101e228]
+                    - link [ref=f101e229] [cursor=pointer]:
+                      - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25ED%259C%2598%25ED%2595%2591%25ED%2581%25AC%25EB%25A6%25BC-%25EB%2593%25A4%25EC%2596%25B4%25EA%25B0%2584-%25EC%25BB%25A4%25ED%2594%25BC-%25EB%25A8%25B8%25EA%25B7%25B8%25EC%259E%2594-RDQbwl8LAAo
+                - figure [ref=f101e232]:
+                  - link [ref=f101e235]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%ED%88%AC%EB%AA%85%ED%95%9C-%EC%9C%A0%EB%A6%AC-%EA%B7%B8%EB%A6%87%EC%97%90-%EC%9E%88%EB%8A%94-%EB%85%B8%EB%9E%80%EC%83%89%EA%B3%BC-%ED%9D%B0%EC%83%89-%EC%82%AC%ED%83%95-FpALBj_vBAQ
+                    - img "투명한 유리 그릇에 있는 노란색과 흰색 사탕" [ref=f101e236]
+                - figure [ref=f101e237]:
+                  - link [ref=f101e240]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EB%A8%B8%EB%9E%AD-%ED%86%A0%ED%95%91%EC%9D%84-%EA%B3%81%EB%93%A4%EC%9D%B8-%EC%9E%91%EC%9D%80-%ED%83%80%EB%A5%B4%ED%8A%B8-%ED%81%B4%EB%A1%9C%EC%A6%88%EC%97%85-Z_yFFL0k7Wc
+                    - img "머랭 토핑을 곁들인 작은 타르트 클로즈업" [ref=f101e241]
+                - figure [ref=f101e242]:
+                  - link [ref=f101e245]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EC%A0%91%EC%8B%9C%EC%97%90-%EC%9D%8C%EC%8B%9D-%EC%A1%B0%EA%B0%81%EC%9D%98-%ED%81%B4%EB%A1%9C%EC%A6%88%EC%97%85-2q9Q1LfPPk0
+                    - img "접시에 음식 조각의 클로즈업" [ref=f101e246]
+                - figure [ref=f101e247]:
+                  - link [ref=f101e250]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%ED%95%91%ED%81%AC-%ED%94%84%EB%A1%9C%EC%8A%A4%ED%8C%85%EC%9D%84-%EA%B3%81%EB%93%A4%EC%9D%B8-%EC%BB%B5%EC%BC%80%EC%9D%B4%ED%81%AC-%ED%81%B4%EB%A1%9C%EC%A6%88%EC%97%85-t-UkPD9q0q0
+                    - img "핑크 프로스팅을 곁들인 컵케이크 클로즈업" [ref=f101e251]
+                - figure [ref=f101e252]:
+                  - generic [ref=f101e254]:
+                    - link [ref=f101e255]:
+                      - /url: /ko/%EC%82%AC%EC%A7%84/%ED%81%AC%EB%A6%AC%EB%AF%B8%ED%95%98%EA%B3%A0-%EC%A7%88%EA%B0%90%EC%9D%B4-%EC%9E%88%EB%8A%94-%ED%9D%B0%EC%83%89-%EC%9D%8C%EC%8B%9D%EC%9D%98-%ED%81%B4%EB%A1%9C%EC%A6%88%EC%97%85-WEPKGkaVs7E
+                      - img "크리미하고 질감이 있는 흰색 음식의 클로즈업" [ref=f101e256]
+                    - link [ref=f101e257] [cursor=pointer]:
+                      - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25ED%2581%25AC%25EB%25A6%25AC%25EB%25AF%25B8%25ED%2595%2598%25EA%25B3%25A0-%25EC%25A7%2588%25EA%25B0%2590%25EC%259D%25B4-%25EC%259E%2588%25EB%258A%2594-%25ED%259D%25B0%25EC%2583%2589-%25EC%259D%258C%25EC%258B%259D%25EC%259D%2598-%25ED%2581%25B4%25EB%25A1%259C%25EC%25A6%2588%25EC%2597%2585-WEPKGkaVs7E
+              - generic [ref=f101e260]:
+                - figure [ref=f101e261]:
+                  - link [ref=f101e264]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EC%A0%91%EC%8B%9C%EC%97%90-%EC%BC%80%EC%9D%B4%ED%81%AC%EC%9D%98-%ED%81%B4%EB%A1%9C%EC%A6%88%EC%97%85-3_SclaQF95c
+                    - img "접시에 케이크의 클로즈업" [ref=f101e265]
+                - figure [ref=f101e266]:
+                  - link [ref=f101e269]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%ED%9C%98%ED%95%91%ED%81%AC%EB%A6%BC-%EC%98%AC%EB%A6%B0-%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%94%94%EC%A0%80%ED%8A%B8-yrl9JkEK-G8
+                    - img "두꺼운 흰색 휘핑크림이 둥근 디저트 위에 펼쳐져 있었다" [ref=f101e270]
+                - figure [ref=f101e271]:
+                  - link [ref=f101e274]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EA%B2%80%EC%9D%80-%EC%84%B8%EB%9D%BC%EB%AF%B9-%EC%A0%91%EC%8B%9C%EC%97%90-%ED%9D%B0%EC%83%89-%ED%8C%8C%EC%8A%A4%ED%83%80-A43QCRZK7NM
+                    - img "검은 세라믹 접시에 흰색 파스타" [ref=f101e275]
+                - figure [ref=f101e276]:
+                  - generic [ref=f101e278]:
+                    - link [ref=f101e279]:
+                      - /url: /ko/%EC%82%AC%EC%A7%84/%EC%B9%BC%EC%9D%B4-%ED%81%B0-%EB%B2%84%ED%84%B0-%EB%8D%94%EB%AF%B8%EB%A5%BC-%EC%9E%90%EB%A6%85%EB%8B%88%EB%8B%A4-amwGVmS0upE
+                      - img "칼이 큰 버터 더미를 자릅니다" [ref=f101e280]
+                    - link [ref=f101e281] [cursor=pointer]:
+                      - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EC%25B9%25BC%25EC%259D%25B4-%25ED%2581%25B0-%25EB%25B2%2584%25ED%2584%25B0-%25EB%258D%2594%25EB%25AF%25B8%25EB%25A5%25BC-%25EC%259E%2590%25EB%25A6%2585%25EB%258B%2588%25EB%258B%25A4-amwGVmS0upE
+                - figure [ref=f101e284]:
+                  - generic [ref=f101e286]:
+                    - link [ref=f101e287]:
+                      - /url: /ko/%EC%82%AC%EC%A7%84/%EC%9E%A5%EC%8B%9D%EC%9A%A9-%EC%86%8C%EC%9A%A9%EB%8F%8C%EC%9D%B4%EA%B0%80-%EC%9E%88%EB%8A%94-%ED%9D%B0%EC%83%89-%ED%94%84%EB%A1%9C%EC%8A%A4%ED%8B%B0%EB%93%9C-%EC%BC%80%EC%9D%B4%ED%81%AC-%ED%81%B4%EB%A1%9C%EC%A6%88%EC%97%85-JSKRt3iDC9E
+                      - img "장식용 소용돌이가 있는 흰색 프로스티드 케이크 클로즈업" [ref=f101e288]
+                    - link [ref=f101e289] [cursor=pointer]:
+                      - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EC%259E%25A5%25EC%258B%259D%25EC%259A%25A9-%25EC%2586%258C%25EC%259A%25A9%25EB%258F%258C%25EC%259D%25B4%25EA%25B0%2580-%25EC%259E%2588%25EB%258A%2594-%25ED%259D%25B0%25EC%2583%2589-%25ED%2594%2584%25EB%25A1%259C%25EC%258A%25A4%25ED%258B%25B0%25EB%2593%259C-%25EC%25BC%2580%25EC%259D%25B4%25ED%2581%25AC-%25ED%2581%25B4%25EB%25A1%259C%25EC%25A6%2588%25EC%2597%2585-JSKRt3iDC9E
+                - figure [ref=f101e292]:
+                  - link [ref=f101e295]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%ED%95%9C-%EC%A1%B0%EA%B0%81%EC%9D%84-%EC%9E%98%EB%9D%BC%EB%82%B8-%EC%BC%80%EC%9D%B4%ED%81%AC-tIUJTVeOHYs
+                    - img "한 조각을 잘라낸 케이크" [ref=f101e296]
+    - generic:
+      - region "Notifications"

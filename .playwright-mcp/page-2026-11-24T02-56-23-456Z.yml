@@ -1,0 +1,234 @@
+- generic [ref=f106e5]:
+  - navigation [ref=f106e6]:
+    - generic [ref=f106e7]:
+      - generic [ref=f106e8]:
+        - link "Unsplash 홈" [ref=f106e9] [cursor=pointer]:
+          - /url: /ko
+          - img "Unsplash 홈" [ref=f106e10]
+        - link "사진" [ref=f106e12] [cursor=pointer]:
+          - /url: /ko
+        - link "일러스트" [ref=f106e15] [cursor=pointer]:
+          - /url: /ko/%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8
+      - generic [ref=f106e18]:
+        - button "탐색" [ref=f106e19] [cursor=pointer]
+        - button "컬렉션" [ref=f106e22] [cursor=pointer]
+        - button "다운로드 내역" [ref=f106e25] [cursor=pointer]
+      - button "북마크" [ref=f106e29] [cursor=pointer]
+    - generic [ref=f106e32]:
+      - link "로그인 / 가입" [ref=f106e33] [cursor=pointer]:
+        - /url: /ko/%EB%A1%9C%EA%B7%B8%EC%9D%B8?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EB%258B%25A4%25EC%25B1%2584%25EB%25A1%259C%25EC%259A%25B4-%25EB%25AC%25BC%25EA%25B1%25B4%25EC%259D%2598-%25EA%25B7%25B8%25EB%25A3%25B9-muoL8rkvAXo
+      - button "언어" [ref=f106e36] [cursor=pointer]
+      - button "메뉴" [ref=f106e39] [cursor=pointer]
+  - generic [ref=f106e42]:
+    - generic [ref=f106e43]:
+      - navigation [ref=f106e44]:
+        - search "사이트 전체에서 이미지 찾기" [ref=f106e46]:
+          - button "Unsplash 검색" [ref=f106e47] [cursor=pointer]
+          - combobox [ref=f106e50]:
+            - searchbox "Unsplash 검색" [ref=f106e51]
+            - listbox
+          - button "시각적 검색" [ref=f106e53] [cursor=pointer]
+        - generic [ref=f106e56]:
+          - link "Unsplash+ 구독" [ref=f106e57] [cursor=pointer]:
+            - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4
+          - link "로그인" [ref=f106e58] [cursor=pointer]:
+            - /url: /ko/%EB%A1%9C%EA%B7%B8%EC%9D%B8?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EB%258B%25A4%25EC%25B1%2584%25EB%25A1%259C%25EC%259A%25B4-%25EB%25AC%25BC%25EA%25B1%25B4%25EC%259D%2598-%25EA%25B7%25B8%25EB%25A3%25B9-muoL8rkvAXo
+        - button "이미지 제출" [ref=f106e60] [cursor=pointer]
+      - generic [ref=f106e61]:
+        - generic [ref=f106e62]:
+          - banner [ref=f106e64]:
+            - generic [ref=f106e66]:
+              - link [ref=f106e67] [cursor=pointer]:
+                - /url: /ko/@jobsavelsberg
+              - generic [ref=f106e70]:
+                - link "Job Savelsberg" [ref=f106e71] [cursor=pointer]:
+                  - /url: /ko/@jobsavelsberg
+                - link "고용 가능" [ref=f106e73] [cursor=pointer]:
+                  - /url: /ko/@jobsavelsberg
+            - generic [ref=f106e76]:
+              - button "북마크" [ref=f106e77] [cursor=pointer]
+              - button "컬렉션에 추가" [ref=f106e80] [cursor=pointer]
+              - button "이미지 편집" [ref=f106e83] [cursor=pointer]
+              - generic [ref=f106e87]:
+                - link "무료 다운로드" [ref=f106e88] [cursor=pointer]:
+                  - /url: https://unsplash.com/photos/muoL8rkvAXo/download?force=true
+                - button "다운로드 크기 선택" [ref=f106e90] [cursor=pointer]
+          - button "이 이미지 확대" [ref=f106e96]:
+            - img "다채로운 물건의 그룹" [ref=f106e97]
+          - generic [ref=f106e98]:
+            - generic [ref=f106e99]:
+              - generic [ref=f106e100]:
+                - generic [ref=f106e101]:
+                  - heading "조회수" [level=3] [ref=f106e102]
+                  - text: 560,273
+                - generic [ref=f106e103]:
+                  - heading "다운로드" [level=3] [ref=f106e104]
+                  - text: 6,987
+              - generic [ref=f106e106]:
+                - heading "소개 매체" [level=3] [ref=f106e107]
+                - generic [ref=f106e108]:
+                  - link "사진" [ref=f106e109] [cursor=pointer]:
+                    - /url: /ko
+                  - text: ","
+                  - link "텍스처" [ref=f106e110] [cursor=pointer]:
+                    - /url: /ko/t/textures-patterns
+                  - text: ","
+                  - link "건축학" [ref=f106e111] [cursor=pointer]:
+                    - /url: /ko/t/architecture-interior
+              - generic [ref=f106e112]:
+                - button "이 이미지 공유" [ref=f106e113] [cursor=pointer]:
+                  - generic [ref=f106e116]: 공유
+                - button "이 이미지 관련 통계" [ref=f106e117] [cursor=pointer]:
+                  - generic [ref=f106e120]: 정보
+                - button "더 많은 작업" [ref=f106e121] [cursor=pointer]
+            - generic [ref=f106e125]:
+              - heading "다채로운 물건의 그룹" [level=1] [ref=f106e127]
+              - paragraph [ref=f106e131]: Singapore Singapore에서 Job Savelsberg(@jobsavelsberg)의 이 무료 텍스처, 추상적인, 도시 및 건물 HD 사진 다운로드
+              - generic [ref=f106e133]:
+                - generic [ref=f106e134]: Fraser Street, Singapore
+                - generic [ref=f106e143]:
+                  - time [ref=f106e144]: 2022년 7월 23일
+                  - text: 에 게시됨
+                - button "NIKON CORPORATION, NIKON D3300" [ref=f106e149] [cursor=pointer]
+                - generic [ref=f106e153]:
+                  - link "Unsplash 라이선스" [ref=f106e154] [cursor=pointer]:
+                    - /url: /ko/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4
+                  - text: 하에서 무료로 사용 가능
+            - generic [ref=f106e156]:
+              - link "텍스처" [ref=f106e157] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%ED%85%8D%EC%8A%A4%EC%B2%98
+              - link "추상적인" [ref=f106e158] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%B6%94%EC%83%81%EC%A0%81%EC%9D%B8
+              - link "도시" [ref=f106e159] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EB%8F%84%EC%8B%9C
+              - link "건물" [ref=f106e160] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EA%B1%B4%EB%AC%BC
+              - link "건축학" [ref=f106e161] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EA%B1%B4%EC%B6%95%ED%95%99
+              - link "무늬" [ref=f106e162] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EB%AC%B4%EB%8A%AC
+              - link "싱가포르" [ref=f106e163] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%8B%B1%EA%B0%80%ED%8F%AC%EB%A5%B4
+              - link "회색" [ref=f106e164] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%ED%9A%8C%EC%83%89
+              - link "윈도우" [ref=f106e165] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%9C%88%EB%8F%84%EC%9A%B0
+              - link "마천루" [ref=f106e166] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EB%A7%88%EC%B2%9C%EB%A3%A8
+              - link "벌집" [ref=f106e167] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EB%B2%8C%EC%A7%91
+              - link "고층 건물" [ref=f106e168] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EA%B3%A0%EC%B8%B5-%EA%B1%B4%EB%AC%BC
+              - link "도시의" [ref=f106e169] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EB%8F%84%EC%8B%9C%EC%9D%98
+              - link "시" [ref=f106e170] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%8B%9C
+              - link "지붕" [ref=f106e171] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%A7%80%EB%B6%95
+              - link "수도" [ref=f106e172] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%88%98%EB%8F%84
+        - generic [ref=f106e175]:
+          - paragraph [ref=f106e178]: iStock에서 프리미엄 관련 이미지 찾아보기 | 코드 UNSPLASH20로 20% 할인 혜택 받기
+          - generic [ref=f106e189]:
+            - heading "관련 이미지" [level=4] [ref=f106e191]
+            - generic [ref=f106e195]:
+              - generic [ref=f106e196]:
+                - figure [ref=f106e197]:
+                  - link [ref=f106e200]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EC%B2%AD%EB%A1%9D%EC%83%89-%ED%8E%98%EC%9D%B8%ED%8A%B8-%EB%B2%BD-GNyy-D-SNN8
+                    - img "청록색 페인트 벽" [ref=f106e201]
+                - figure [ref=f106e202]:
+                  - link [ref=f106e205]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EC%82%AC%EA%B0%81%ED%98%95%EC%9C%BC%EB%A1%9C-%EB%A7%8C%EB%93%A0-%EB%B2%BD%EC%9D%98-%ED%9D%91%EB%B0%B1-%EC%82%AC%EC%A7%84-guroioH8Zws
+                    - img "사각형으로 만든 벽의 흑백 사진" [ref=f106e206]
+                - figure [ref=f106e207]:
+                  - link [ref=f106e210]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%ED%9D%B0%EC%83%89%EA%B3%BC-%EA%B2%80%EC%9D%80%EC%83%89-%EC%B2%B4%ED%81%AC-%EB%AC%B4%EB%8A%AC-%EC%A7%81%EB%AC%BC-OoSCC9SPtuk
+                    - img "흰색과 검은색 체크 무늬 직물" [ref=f106e211]
+                - figure [ref=f106e212]:
+                  - generic [ref=f106e214]:
+                    - link [ref=f106e215]:
+                      - /url: /ko/%EC%82%AC%EC%A7%84/%EB%82%98%EB%9E%80%ED%9E%88-%EB%8A%98%EC%96%B4%EC%84%A0-%EA%B3%A0%EC%B8%B5-%EA%B1%B4%EB%AC%BC-483rEMrcau8
+                      - img "나란히 늘어선 고층 건물" [ref=f106e216]
+                    - link [ref=f106e217] [cursor=pointer]:
+                      - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EB%2582%2598%25EB%259E%2580%25ED%259E%2588-%25EB%258A%2598%25EC%2596%25B4%25EC%2584%25A0-%25EA%25B3%25A0%25EC%25B8%25B5-%25EA%25B1%25B4%25EB%25AC%25BC-483rEMrcau8
+                - figure [ref=f106e220]:
+                  - link [ref=f106e223]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EB%B0%B1%EA%B8%B0-lq5hFF2q82Q
+                    - img "백기" [ref=f106e224]
+                - figure [ref=f106e225]:
+                  - link [ref=f106e228]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EA%B1%B4%EB%AC%BC%EC%9D%98-%ED%9D%91%EB%B0%B1-%EC%82%AC%EC%A7%84-XnySPbIVw1I
+                    - img "건물의 흑백 사진" [ref=f106e229]
+              - generic [ref=f106e230]:
+                - figure [ref=f106e231]:
+                  - link [ref=f106e234]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%ED%9A%8C%EC%83%89-%ED%94%BC%EB%9D%BC%EB%AF%B8%EB%93%9C-%EC%B6%94%EC%83%81-%EB%94%94%EC%A7%80%ED%84%B8-%EB%B2%BD%EC%A7%80-vcIJ0CXn44U
+                    - img "회색 피라미드 추상 디지털 벽지" [ref=f106e235]
+                - figure [ref=f106e236]:
+                  - generic [ref=f106e238]:
+                    - link [ref=f106e239]:
+                      - /url: /ko/%EC%82%AC%EC%A7%84/%EA%B7%B8%EB%A6%BC%EC%9E%90%EC%99%80-%EB%B9%9B%EC%9D%B4-%EC%9E%88%EB%8A%94-%EB%8B%A4%EC%9D%B4%EC%95%84%EB%AA%AC%EB%93%9C-%ED%8C%A8%ED%84%B4%EC%9D%98-%ED%91%9C%EB%A9%B4-TXgpZGoC25Q
+                      - img "그림자와 빛이 있는 다이아몬드 패턴의 표면" [ref=f106e240]
+                    - link [ref=f106e241] [cursor=pointer]:
+                      - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EA%25B7%25B8%25EB%25A6%25BC%25EC%259E%2590%25EC%2599%2580-%25EB%25B9%259B%25EC%259D%25B4-%25EC%259E%2588%25EB%258A%2594-%25EB%258B%25A4%25EC%259D%25B4%25EC%2595%2584%25EB%25AA%25AC%25EB%2593%259C-%25ED%258C%25A8%25ED%2584%25B4%25EC%259D%2598-%25ED%2591%259C%25EB%25A9%25B4-TXgpZGoC25Q
+                - figure [ref=f106e244]:
+                  - link [ref=f106e247]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EA%B8%88%EC%86%8D%EC%84%B1-%EA%B4%91%ED%83%9D%EC%9D%84-%EA%B0%80%EC%A7%84-%EA%B8%B0%ED%95%98%ED%95%99%EC%A0%81-%EB%B2%8C%EC%A7%91-%EB%AC%B4%EB%8A%AC-IixxYPH1gMs
+                    - img "금속성 광택을 가진 기하학적 벌집 무늬" [ref=f106e248]
+                - figure [ref=f106e249]:
+                  - link [ref=f106e252]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%ED%83%9C%EC%96%91%EC%9D%80-%EA%B1%B4%EB%AC%BC%EC%9D%98-%EC%B0%BD%EB%AC%B8%EC%9D%84-%ED%86%B5%ED%95%B4-%EB%B9%9B%EB%82%9C%EB%8B%A4-yrNN5-ndR-4
+                    - img "태양은 건물의 창문을 통해 빛난다" [ref=f106e253]
+                - figure [ref=f106e254]:
+                  - link [ref=f106e257]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EB%B0%B1%EC%83%89-%EC%B6%94%EC%83%81%EC%A0%81%EC%9D%B8-%EA%B8%B0%ED%95%98%ED%95%99-%EC%82%BD%ED%99%94-Fixg8KipOg8
+                    - img "백색 추상적인 기하학 삽화" [ref=f106e258]
+                - figure [ref=f106e259]:
+                  - generic [ref=f106e261]:
+                    - link [ref=f106e262]:
+                      - /url: /ko/%EC%82%AC%EC%A7%84/%EB%B0%B0%EA%B2%BD-%ED%8C%A8%ED%84%B4-n3SX_iPxrGg
+                      - img "배경 패턴" [ref=f106e263]
+                    - link [ref=f106e264] [cursor=pointer]:
+                      - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EB%25B0%25B0%25EA%25B2%25BD-%25ED%258C%25A8%25ED%2584%25B4-n3SX_iPxrGg
+                - figure [ref=f106e267]:
+                  - link [ref=f106e270]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EA%B6%8C%EC%B4%9D-%EA%B7%B8%EB%A3%B9-pPjz4UBXO3I
+                    - img "권총 그룹" [ref=f106e271]
+              - generic [ref=f106e272]:
+                - figure [ref=f106e273]:
+                  - link [ref=f106e276]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%ED%9D%91%EB%B0%B1-%EC%BD%98%ED%81%AC%EB%A6%AC%ED%8A%B8-%EA%B1%B4%EB%AC%BC-gasP3vwjzlA
+                    - img "흑백 콘크리트 건물" [ref=f106e277]
+                - figure [ref=f106e278]:
+                  - link [ref=f106e281]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%ED%9A%8C%EC%83%89-%EB%B2%8C%EC%A7%91-%EA%B1%B4%EB%AC%BC-%EC%99%B8%EA%B4%80-0tHCfa_GzF4
+                    - img "회색 벌집 건물 외관" [ref=f106e282]
+                - figure [ref=f106e283]:
+                  - generic [ref=f106e285]:
+                    - link [ref=f106e286]:
+                      - /url: /ko/%EC%82%AC%EC%A7%84/%ED%98%84%EB%8C%80-%EA%B1%B4%EB%AC%BC%EC%9D%98-%EA%B1%B4%EC%B6%95%EC%A0%81-%EA%B4%80%EC%A0%90-fszbTS9HyqI
+                      - img "현대 건물의 건축적 관점" [ref=f106e287]
+                    - link [ref=f106e288] [cursor=pointer]:
+                      - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25ED%2598%2584%25EB%258C%2580-%25EA%25B1%25B4%25EB%25AC%25BC%25EC%259D%2598-%25EA%25B1%25B4%25EC%25B6%2595%25EC%25A0%2581-%25EA%25B4%2580%25EC%25A0%2590-fszbTS9HyqI
+                - figure [ref=f106e291]:
+                  - link [ref=f106e294]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EA%B1%B0%EC%9A%B8-%EB%B2%BD%EC%9D%98-%ED%9D%91%EB%B0%B1-%EC%82%AC%EC%A7%84-MJ2LYT4KTx8
+                    - img "거울 벽의 흑백 사진" [ref=f106e295]
+                - figure [ref=f106e296]:
+                  - link [ref=f106e299]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EA%B1%B4%EB%AC%BC%EC%9D%98-%EC%B2%9C%EC%9E%A5%EC%97%90%EB%8A%94-%EB%A7%8E%EC%9D%80-%EC%A1%B0%EB%AA%85%EC%9D%B4-%EC%9E%88%EC%8A%B5%EB%8B%88%EB%8B%A4-v4VjesVFU4U
+                    - img "건물의 천장에는 많은 조명이 있습니다" [ref=f106e300]
+                - figure [ref=f106e301]:
+                  - link [ref=f106e304]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EA%B1%B4%EB%AC%BC-%EC%B0%BD%EB%AC%B8%EC%9D%98-%ED%9D%91%EB%B0%B1-%EC%82%AC%EC%A7%84-VbqZWa8UGlY
+                    - img "건물 창문의 흑백 사진" [ref=f106e305]
+                - figure [ref=f106e306]:
+                  - generic [ref=f106e308]:
+                    - link [ref=f106e309]:
+                      - /url: /ko/%EC%82%AC%EC%A7%84/%ED%95%A8%EA%BB%98-%EC%8C%93%EC%9D%B8-%ED%81%90%EB%B8%8C-%EB%AC%B4%EB%A6%AC-DwdKl7UA7wg
+                      - img "함께 쌓인 큐브 무리" [ref=f106e310]
+                    - link [ref=f106e311] [cursor=pointer]:
+                      - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25ED%2595%25A8%25EA%25BB%2598-%25EC%258C%2593%25EC%259D%25B8-%25ED%2581%2590%25EB%25B8%258C-%25EB%25AC%25B4%25EB%25A6%25AC-DwdKl7UA7wg
+    - generic:
+      - region "Notifications"

@@ -1,0 +1,299 @@
+- generic [ref=f74e4]:
+  - banner:
+    - link "콘텐츠로 건너뛰기":
+      - /url: "#"
+    - generic [ref=f74e13]:
+      - generic [ref=f74e15]:
+        - generic [ref=f74e16]:
+          - combobox "검색" [ref=f74e18]: vintage cake slice charm
+          - generic [ref=f74e19]:
+            - button "검색 입력 삭제" [ref=f74e23] [cursor=pointer]
+            - generic "이미지 업로드" [ref=f74e30]:
+              - button "Pinterest 렌즈" [ref=f74e31] [cursor=pointer]
+        - button "모든 핀 드롭다운" [ref=f74e38] [cursor=pointer]:
+          - generic [ref=f74e40]:
+            - generic [ref=f74e41]: 모든 핀
+            - img "드롭다운" [ref=f74e43]
+      - link "내 프로필" [ref=f74e49] [cursor=pointer]:
+        - /url: /wjsgown135/
+        - img [ref=f74e56]:
+          - generic [ref=f74e57]: 전
+      - button "계정" [ref=f74e61] [cursor=pointer]
+  - navigation [ref=f74e66]:
+    - generic [ref=f74e68]:
+      - generic [ref=f74e69]:
+        - generic "홈" [ref=f74e73]:
+          - link "홈" [ref=f74e74] [cursor=pointer]:
+            - /url: /
+        - generic "홈" [ref=f74e81]:
+          - link "홈" [ref=f74e82] [cursor=pointer]:
+            - /url: /
+        - generic "내 보드" [ref=f74e89]:
+          - link "내 보드" [ref=f74e90] [cursor=pointer]:
+            - /url: /wjsgown135/
+        - generic "만들기" [ref=f74e97]:
+          - button "만들기" [ref=f74e98] [cursor=pointer]
+        - generic "메시지" [ref=f74e110]:
+          - button "메시지" [ref=f74e111] [cursor=pointer]
+      - generic "설정 및 지원" [ref=f74e120]:
+        - button "설정 및 지원" [ref=f74e121] [cursor=pointer]
+  - main [ref=f74e126]:
+    - generic [ref=f74e129]:
+      - heading "검색 결과 페이지" [level=1] [ref=f74e131]
+      - region "필터 및 세분화 검색" [ref=f74e135]:
+        - button "필터 표시" [ref=f74e144] [cursor=pointer]
+      - generic [ref=f74e155]:
+        - generic [ref=f74e156]: vintage cake slice charm 검색 결과를 추가로 표시
+        - list [ref=f74e161]:
+          - listitem [ref=f74e162]:
+            - group "핀 카드" [ref=f74e167]:
+              - generic [ref=f74e169]:
+                - link "제목 없음 핀 페이지" [ref=f74e171] [cursor=pointer]:
+                  - /url: /pin/1019854278123061476/
+                  - img "포함된 이미지:" [ref=f74e181]
+                - generic "추가 작업" [ref=f74e190]:
+                  - button "추가 작업" [ref=f74e191] [cursor=pointer]
+          - listitem [ref=f74e196]:
+            - group "핀 카드" [ref=f74e201]:
+              - generic [ref=f74e203]:
+                - link "temu.com" [ref=f74e207] [cursor=pointer]:
+                  - /url: https://www.temu.com/ul/kuiper/un3.html?subj=dpa-un&_bg_fs=1&_p_jump_id=1082&_x_vst_scene=adg&goods_id=607153200952815&adg_ctx=a-83bb758b~c-0a92cdee&_p_rfs=1&_x_ads_channel=pinterest&_x_ads_creative_id=4260608657129&_x_ads_id=2680082645523&_x_ads_set=626753445840&_x_ads_sub_channel=shopping&_x_ns_catalog_id=1531572374380&_x_ns_creative=4260608657129&_x_ns_gid=607153200952815&_x_ns_product_id=115040430592034&_x_ns_prz_type=101&locale_override=185~~KRW&utm_campaign=626753445840&utm_medium=PaidSocial&utm_source=Pinterest&utm_content=2680082645523&pp=0
+                  - 'img "포함된 이미지: Temu | 1개 3D 프린팅 케이크 캔들 링" [ref=f74e218]'
+                - generic [ref=f74e222]:
+                  - generic [ref=f74e223]:
+                    - heading [level=2] [ref=f74e228]:
+                      - link "Temu | 1개 3D 프린팅 케이크 캔들 링 몽환적인 케이크 장식 착용 가능한 손가락 반지 정교한 생일 선물 주얼리(캔들 미포함)" [ref=f74e232] [cursor=pointer]:
+                        - /url: https://www.temu.com/ul/kuiper/un3.html?subj=dpa-un&_bg_fs=1&_p_jump_id=1082&_x_vst_scene=adg&goods_id=607153200952815&adg_ctx=a-83bb758b~c-0a92cdee&_p_rfs=1&_x_ads_channel=pinterest&_x_ads_creative_id=4260608657129&_x_ads_id=2680082645523&_x_ads_set=626753445840&_x_ads_sub_channel=shopping&_x_ns_catalog_id=1531572374380&_x_ns_creative=4260608657129&_x_ns_gid=607153200952815&_x_ns_product_id=115040430592034&_x_ns_prz_type=101&locale_override=185~~KRW&utm_campaign=626753445840&utm_medium=PaidSocial&utm_source=Pinterest&utm_content=2680082645523&pp=0
+                    - link "Temu_Korea 후원 핀" [ref=f74e236] [cursor=pointer]:
+                      - /url: /ads_fb40/
+                      - generic [ref=f74e238]:
+                        - generic [ref=f74e239]: Temu_Korea
+                        - generic [ref=f74e240]: 후원 핀
+                  - generic "추가 작업" [ref=f74e248]:
+                    - button "추가 작업" [ref=f74e249] [cursor=pointer]
+          - listitem [ref=f74e254]:
+            - group "핀 카드" [ref=f74e259]:
+              - generic [ref=f74e261]:
+                - link "조각케이크 클리커 핀 페이지" [ref=f74e263] [cursor=pointer]:
+                  - /url: /pin/4610067641162426688/
+                  - 'img "포함된 이미지: 조각케이크 클리커" [ref=f74e273]'
+                - generic [ref=f74e278]:
+                  - generic [ref=f74e280]:
+                    - generic [ref=f74e282]:
+                      - img "쇼핑 가능한 핀 표시기" [ref=f74e284]
+                      - heading [level=2] [ref=f74e287]:
+                        - link "조각케이크 클리커" [ref=f74e289] [cursor=pointer]:
+                          - /url: /pin/4610067641162426688/
+                    - link "Handi" [ref=f74e291] [cursor=pointer]:
+                      - /url: /pin/4610067641162426688/
+                      - generic "Handi" [ref=f74e295]
+                  - generic "추가 작업" [ref=f74e298]:
+                    - button "추가 작업" [ref=f74e299] [cursor=pointer]
+          - listitem [ref=f74e304]:
+            - group "핀 카드" [ref=f74e309]:
+              - generic [ref=f74e311]:
+                - link "Alien Cat Strawberry Cake Keychain & Hair Clip Accessory 핀 페이지" [ref=f74e313] [cursor=pointer]:
+                  - /url: /pin/4598949345352161408/
+                  - 'img "포함된 이미지: Alien Cat Strawberry Cake Keychain & Hair Clip Accessory" [ref=f74e323]'
+                - generic [ref=f74e328]:
+                  - generic [ref=f74e329]:
+                    - heading [level=2] [ref=f74e334]:
+                      - link "Alien Cat Strawberry Cake Keychain & Hair Clip Accessory" [ref=f74e336] [cursor=pointer]:
+                        - /url: /pin/4598949345352161408/
+                    - link "Etsy" [ref=f74e339] [cursor=pointer]:
+                      - /url: /etsy/
+                      - generic "Etsy" [ref=f74e346]
+                  - generic "추가 작업" [ref=f74e349]:
+                    - button "추가 작업" [ref=f74e350] [cursor=pointer]
+          - listitem [ref=f74e355]:
+            - group "핀 카드" [ref=f74e360]:
+              - generic [ref=f74e362]:
+                - link "'A Piece of Cake' Retro Aesthetic Charm - Pendant 핀 페이지" [ref=f74e364] [cursor=pointer]:
+                  - /url: /pin/636907572339808869/
+                  - 'img "포함된 이미지: ''A Piece of Cake'' Retro Aesthetic Charm - Pendant" [ref=f74e374]'
+                - generic [ref=f74e379]:
+                  - generic [ref=f74e380]:
+                    - heading [level=2] [ref=f74e385]:
+                      - link "'A Piece of Cake' Retro Aesthetic Charm - Pendant" [ref=f74e387] [cursor=pointer]:
+                        - /url: /pin/636907572339808869/
+                    - link "Fresh Goods Market" [ref=f74e390] [cursor=pointer]:
+                      - /url: /freshgoodsmarket/
+                      - generic "Fresh Goods Market" [ref=f74e397]
+                  - generic "추가 작업" [ref=f74e400]:
+                    - button "추가 작업" [ref=f74e401] [cursor=pointer]
+          - listitem [ref=f74e406]:
+            - group "핀 카드" [ref=f74e411]:
+              - generic [ref=f74e413]:
+                - link "A11-Juicy Couture chocolate cake slice charm 핀 페이지" [ref=f74e415] [cursor=pointer]:
+                  - /url: /pin/4610560207952014720/
+                  - 'img "포함된 이미지: A11-Juicy Couture chocolate cake slice charm" [ref=f74e425]'
+                - generic [ref=f74e430]:
+                  - generic [ref=f74e431]:
+                    - heading [level=2] [ref=f74e436]:
+                      - link "A11-Juicy Couture chocolate cake slice charm" [ref=f74e438] [cursor=pointer]:
+                        - /url: /pin/4610560207952014720/
+                    - link "Etsy" [ref=f74e441] [cursor=pointer]:
+                      - /url: /etsy/
+                      - generic "Etsy" [ref=f74e448]
+                  - generic "추가 작업" [ref=f74e451]:
+                    - button "추가 작업" [ref=f74e452] [cursor=pointer]
+          - listitem [ref=f74e457]:
+            - group "핀 카드" [ref=f74e462]:
+              - generic [ref=f74e464]:
+                - link "제목 없음 핀 페이지" [ref=f74e466] [cursor=pointer]:
+                  - /url: /pin/757238124892252566/
+                  - img "포함된 이미지:" [ref=f74e476]
+                - generic "추가 작업" [ref=f74e485]:
+                  - button "추가 작업" [ref=f74e486] [cursor=pointer]
+          - listitem [ref=f74e491]:
+            - group "핀 카드" [ref=f74e496]:
+              - generic [ref=f74e498]:
+                - link "제목 없음 핀 페이지" [ref=f74e500] [cursor=pointer]:
+                  - /url: /pin/1037305726696096436/
+                  - img "포함된 이미지:" [ref=f74e510]
+                - generic "추가 작업" [ref=f74e519]:
+                  - button "추가 작업" [ref=f74e520] [cursor=pointer]
+          - listitem [ref=f74e525]:
+            - group "핀 카드" [ref=f74e530]:
+              - generic [ref=f74e532]:
+                - link "'A Piece of Cake' Retro Aesthetic Charm - Pendant +Chain 핀 페이지" [ref=f74e534] [cursor=pointer]:
+                  - /url: /pin/636907572328094316/
+                  - 'img "포함된 이미지: ''A Piece of Cake'' Retro Aesthetic Charm - Pendant +Chain" [ref=f74e544]'
+                - generic [ref=f74e549]:
+                  - generic [ref=f74e550]:
+                    - heading [level=2] [ref=f74e555]:
+                      - link "'A Piece of Cake' Retro Aesthetic Charm - Pendant +Chain" [ref=f74e557] [cursor=pointer]:
+                        - /url: /pin/636907572328094316/
+                    - link "Fresh Goods Market" [ref=f74e560] [cursor=pointer]:
+                      - /url: /freshgoodsmarket/
+                      - generic "Fresh Goods Market" [ref=f74e567]
+                  - generic "추가 작업" [ref=f74e570]:
+                    - button "추가 작업" [ref=f74e571] [cursor=pointer]
+          - listitem [ref=f74e576]:
+            - group "핀 카드" [ref=f74e581]:
+              - generic [ref=f74e583]:
+                - link "Juicy stuff 핀 페이지" [ref=f74e585] [cursor=pointer]:
+                  - /url: /pin/438256607464314729/
+                  - img "포함된 이미지:" [ref=f74e595]
+                - generic "추가 작업" [ref=f74e604]:
+                  - button "추가 작업" [ref=f74e605] [cursor=pointer]
+          - listitem [ref=f74e610]:
+            - group "핀 카드" [ref=f74e615]:
+              - generic [ref=f74e617]:
+                - link "'Sweet Heart' Retro Aesthetic Charm 핀 페이지" [ref=f74e619] [cursor=pointer]:
+                  - /url: /pin/810718370454406541/
+                  - 'img "포함된 이미지: ''Sweet Heart'' Retro Aesthetic Charm" [ref=f74e629]'
+                - generic [ref=f74e634]:
+                  - generic [ref=f74e635]:
+                    - heading [level=2] [ref=f74e640]:
+                      - link "'Sweet Heart' Retro Aesthetic Charm" [ref=f74e642] [cursor=pointer]:
+                        - /url: /pin/810718370454406541/
+                    - link "Fresh Goods Market" [ref=f74e645] [cursor=pointer]:
+                      - /url: /freshgoodsmarket/
+                      - generic "Fresh Goods Market" [ref=f74e652]
+                  - generic "추가 작업" [ref=f74e655]:
+                    - button "추가 작업" [ref=f74e656] [cursor=pointer]
+          - listitem [ref=f74e661]:
+            - group "핀 카드" [ref=f74e666]:
+              - generic [ref=f74e668]:
+                - link "have your cake charm 핀 페이지" [ref=f74e670] [cursor=pointer]:
+                  - /url: /pin/4602749274034234240/
+                  - 'img "포함된 이미지: have your cake charm" [ref=f74e680]'
+                - generic [ref=f74e685]:
+                  - generic [ref=f74e686]:
+                    - heading [level=2] [ref=f74e691]:
+                      - link "have your cake charm" [ref=f74e693] [cursor=pointer]:
+                        - /url: /pin/4602749274034234240/
+                    - link "frkl." [ref=f74e696] [cursor=pointer]:
+                      - /url: /myfrkl/
+                      - generic "frkl." [ref=f74e703]
+                  - generic "추가 작업" [ref=f74e706]:
+                    - button "추가 작업" [ref=f74e707] [cursor=pointer]
+          - listitem [ref=f74e712]:
+            - group "핀 카드" [ref=f74e717]:
+              - generic [ref=f74e719]:
+                - link "Fig Days Collective 핀 페이지" [ref=f74e721] [cursor=pointer]:
+                  - /url: /pin/4591912527727204416/
+                  - 'img "포함된 이미지: Fig Days Collective" [ref=f74e731]'
+                - generic [ref=f74e736]:
+                  - heading [level=2] [ref=f74e742]:
+                    - link "Fig Days Collective" [ref=f74e744] [cursor=pointer]:
+                      - /url: /pin/4591912527727204416/
+                  - generic "추가 작업" [ref=f74e747]:
+                    - button "추가 작업" [ref=f74e748] [cursor=pointer]
+          - listitem [ref=f74e753]:
+            - group "핀 카드" [ref=f74e758]:
+              - generic [ref=f74e760]:
+                - link "BIRTHDAY CAKE CHARM 핀 페이지" [ref=f74e762] [cursor=pointer]:
+                  - /url: /pin/709387378856449996/
+                  - img "포함된 이미지:" [ref=f74e772]
+                - generic [ref=f74e777]:
+                  - heading [level=2] [ref=f74e783]:
+                    - link "BIRTHDAY CAKE CHARM" [ref=f74e785] [cursor=pointer]:
+                      - /url: /pin/709387378856449996/
+                  - generic "추가 작업" [ref=f74e788]:
+                    - button "추가 작업" [ref=f74e789] [cursor=pointer]
+          - listitem [ref=f74e794]:
+            - group "핀 카드" [ref=f74e799]:
+              - generic [ref=f74e801]:
+                - link "No Brand Women's Jewellery 핀 페이지" [ref=f74e803] [cursor=pointer]:
+                  - /url: /pin/4597541987887781952/
+                  - 'img "포함된 이미지: No Brand Women''s Jewellery" [ref=f74e813]'
+                - generic [ref=f74e818]:
+                  - generic [ref=f74e819]:
+                    - heading [level=2] [ref=f74e824]:
+                      - link "No Brand Women's Jewellery" [ref=f74e826] [cursor=pointer]:
+                        - /url: /pin/4597541987887781952/
+                    - link "Depop" [ref=f74e829] [cursor=pointer]:
+                      - /url: /depop/
+                      - generic "Depop" [ref=f74e836]
+                  - generic "추가 작업" [ref=f74e839]:
+                    - button "추가 작업" [ref=f74e840] [cursor=pointer]
+          - listitem [ref=f74e845]:
+            - group "핀 카드" [ref=f74e850]:
+              - generic [ref=f74e852]:
+                - link "Have Your Cake Charm for Women in Gold, Gold/Brass/Enamel by frkl at Anthropologie 핀 페이지" [ref=f74e854] [cursor=pointer]:
+                  - /url: /pin/4607041803037038336/
+                  - 'img "포함된 이미지: Have Your Cake Charm for Women in Gold, Gold/Brass/Enamel by frkl at Anthropologie" [ref=f74e864]'
+                - generic [ref=f74e869]:
+                  - generic [ref=f74e870]:
+                    - heading [level=2] [ref=f74e875]:
+                      - link "Have Your Cake Charm for Women in Gold, Gold/Brass/Enamel by frkl at Anthropologie" [ref=f74e877] [cursor=pointer]:
+                        - /url: /pin/4607041803037038336/
+                    - link "Anthropologie Europe" [ref=f74e880] [cursor=pointer]:
+                      - /url: /anthropologieeu/
+                      - generic "Anthropologie Europe" [ref=f74e887]
+                  - generic "추가 작업" [ref=f74e890]:
+                    - button "추가 작업" [ref=f74e891] [cursor=pointer]
+          - listitem [ref=f74e896]:
+            - group "핀 카드" [ref=f74e901]:
+              - generic [ref=f74e903]:
+                - link "3D Cake Star Keychain for Women Bag Pendant Novelty Mango Triangle Cream Dessert Resin Key Chains 핀 페이지" [ref=f74e905] [cursor=pointer]:
+                  - /url: /pin/4610560240690419584/
+                  - 'img "포함된 이미지: 3D Cake Star Keychain for Women Bag Pendant Novelty Mango Triangle Cream Dessert Resin Key Chains" [ref=f74e915]'
+                - generic [ref=f74e920]:
+                  - generic [ref=f74e921]:
+                    - heading [level=2] [ref=f74e926]:
+                      - link "3D Cake Star Keychain for Women Bag Pendant Novelty Mango Triangle Cream Dessert Resin Key Chains" [ref=f74e928] [cursor=pointer]:
+                        - /url: /pin/4610560240690419584/
+                    - link "AliExpress" [ref=f74e931] [cursor=pointer]:
+                      - /url: /aliexpress/
+                      - generic "AliExpress" [ref=f74e938]
+                  - generic "추가 작업" [ref=f74e941]:
+                    - button "추가 작업" [ref=f74e942] [cursor=pointer]
+          - listitem [ref=f74e947]:
+            - group "핀 카드" [ref=f74e952]:
+              - generic [ref=f74e954]:
+                - link "Vintage Charm Sterling Silver 3D Happy Birthday Cake Bracelet Charm 핀 페이지" [ref=f74e956] [cursor=pointer]:
+                  - /url: /pin/4593108772481572928/
+                  - 'img "포함된 이미지: Vintage Charm Sterling Silver 3D Happy Birthday Cake Bracelet Charm" [ref=f74e966]'
+                - generic [ref=f74e971]:
+                  - generic [ref=f74e972]:
+                    - heading [level=2] [ref=f74e977]:
+                      - link "Vintage Charm Sterling Silver 3D Happy Birthday Cake Bracelet Charm" [ref=f74e979] [cursor=pointer]:
+                        - /url: /pin/4593108772481572928/
+                    - link "EtsyUK" [ref=f74e982] [cursor=pointer]:
+                      - /url: /etsy_UK/
+                      - generic "EtsyUK" [ref=f74e989]
+                  - generic "추가 작업" [ref=f74e992]:
+                    - button "추가 작업" [ref=f74e993] [cursor=pointer]

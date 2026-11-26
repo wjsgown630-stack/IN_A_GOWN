@@ -1,0 +1,310 @@
+- generic [ref=f66e4]:
+  - banner:
+    - link "콘텐츠로 건너뛰기":
+      - /url: "#"
+    - generic [ref=f66e13]:
+      - generic [ref=f66e15]:
+        - generic [ref=f66e16]:
+          - combobox "검색" [ref=f66e18]: game controller charm keychain
+          - generic [ref=f66e19]:
+            - button "검색 입력 삭제" [ref=f66e23] [cursor=pointer]
+            - generic "이미지 업로드" [ref=f66e30]:
+              - button "Pinterest 렌즈" [ref=f66e31] [cursor=pointer]
+        - button "모든 핀 드롭다운" [ref=f66e38] [cursor=pointer]:
+          - generic [ref=f66e40]:
+            - generic [ref=f66e41]: 모든 핀
+            - img "드롭다운" [ref=f66e43]
+      - link "내 프로필" [ref=f66e49] [cursor=pointer]:
+        - /url: /wjsgown135/
+        - img [ref=f66e56]:
+          - generic [ref=f66e57]: 전
+      - button "계정" [ref=f66e61] [cursor=pointer]
+  - navigation [ref=f66e66]:
+    - generic [ref=f66e68]:
+      - generic [ref=f66e69]:
+        - generic "홈" [ref=f66e73]:
+          - link "홈" [ref=f66e74] [cursor=pointer]:
+            - /url: /
+        - generic "홈" [ref=f66e81]:
+          - link "홈" [ref=f66e82] [cursor=pointer]:
+            - /url: /
+        - generic "내 보드" [ref=f66e89]:
+          - link "내 보드" [ref=f66e90] [cursor=pointer]:
+            - /url: /wjsgown135/
+        - generic "만들기" [ref=f66e97]:
+          - button "만들기" [ref=f66e98] [cursor=pointer]
+        - generic "업데이트" [ref=f66e107]:
+          - 'button "업데이트: 283개 알림" [ref=f66e108] [cursor=pointer]'
+        - generic "메시지" [ref=f66e117]:
+          - button "메시지" [ref=f66e118] [cursor=pointer]
+      - generic "설정 및 지원" [ref=f66e127]:
+        - button "설정 및 지원" [ref=f66e128] [cursor=pointer]
+  - generic:
+    - complementary "꼬리말 부동 버튼"
+  - main [ref=f66e133]:
+    - generic [ref=f66e136]:
+      - heading "검색 결과 페이지" [level=1] [ref=f66e138]
+      - region "필터 및 세분화 검색" [ref=f66e142]:
+        - button "필터 표시" [ref=f66e151] [cursor=pointer]
+      - generic [ref=f66e162]:
+        - generic [ref=f66e163]: game controller charm keychain 검색 결과를 추가로 불러오는 중
+        - list [ref=f66e168]:
+          - listitem [ref=f66e169]:
+            - group "핀 카드" [ref=f66e174]:
+              - generic [ref=f66e176]:
+                - link "Handmade Gaming Controller Phone Charm - Beaded Gamer Wrist Strap 핀 페이지" [ref=f66e178] [cursor=pointer]:
+                  - /url: /pin/4595993874575740800/
+                  - 'img "포함된 이미지: Handmade Gaming Controller Phone Charm - Beaded Gamer Wrist Strap" [ref=f66e188]'
+                - generic [ref=f66e193]:
+                  - generic [ref=f66e194]:
+                    - heading [level=2] [ref=f66e199]:
+                      - link "Handmade Gaming Controller Phone Charm - Beaded Gamer Wrist Strap" [ref=f66e201] [cursor=pointer]:
+                        - /url: /pin/4595993874575740800/
+                    - link "Etsy" [ref=f66e204] [cursor=pointer]:
+                      - /url: /etsy/
+                      - generic "Etsy" [ref=f66e211]
+                  - generic "추가 작업" [ref=f66e214]:
+                    - button "추가 작업" [ref=f66e215] [cursor=pointer]
+          - listitem [ref=f66e220]:
+            - group "핀 카드" [ref=f66e225]:
+              - generic [ref=f66e227]:
+                - link "temu.com" [ref=f66e231] [cursor=pointer]:
+                  - /url: https://www.temu.com/ul/kuiper/un3.html?subj=dpa-un&_bg_fs=1&_p_jump_id=1082&_x_vst_scene=adg&goods_id=601105732826759&adg_ctx=a-8eb1265b~c-7f12f39f&_p_rfs=1&_x_ads_channel=pinterest&_x_ads_creative_id=4260608657129&_x_ads_id=2680082645523&_x_ads_set=626753445840&_x_ads_sub_channel=shopping&_x_ns_catalog_id=1531572374380&_x_ns_creative=4260608657129&_x_ns_gid=601105732826759&_x_ns_product_id=17620892820214&_x_ns_prz_type=101&locale_override=185~~KRW&utm_campaign=626753445840&utm_medium=PaidSocial&utm_source=Pinterest&utm_content=2680082645523&pp=0
+                  - 'img "포함된 이미지: Temu | 1개 화이트 윈드 차임 스타 폰" [ref=f66e242]'
+                - generic [ref=f66e246]:
+                  - generic [ref=f66e247]:
+                    - heading [level=2] [ref=f66e252]:
+                      - link "Temu | 1개 화이트 윈드 차임 스타 폰 스트랩, CCD 펜던트, 가방 액세서리, 다용도 고퀄리티 폰 참" [ref=f66e256] [cursor=pointer]:
+                        - /url: https://www.temu.com/ul/kuiper/un3.html?subj=dpa-un&_bg_fs=1&_p_jump_id=1082&_x_vst_scene=adg&goods_id=601105732826759&adg_ctx=a-8eb1265b~c-7f12f39f&_p_rfs=1&_x_ads_channel=pinterest&_x_ads_creative_id=4260608657129&_x_ads_id=2680082645523&_x_ads_set=626753445840&_x_ads_sub_channel=shopping&_x_ns_catalog_id=1531572374380&_x_ns_creative=4260608657129&_x_ns_gid=601105732826759&_x_ns_product_id=17620892820214&_x_ns_prz_type=101&locale_override=185~~KRW&utm_campaign=626753445840&utm_medium=PaidSocial&utm_source=Pinterest&utm_content=2680082645523&pp=0
+                    - link "Temu_Korea 후원 핀" [ref=f66e260] [cursor=pointer]:
+                      - /url: /ads_fb40/
+                      - generic [ref=f66e262]:
+                        - generic [ref=f66e263]: Temu_Korea
+                        - generic [ref=f66e264]: 후원 핀
+                  - generic "추가 작업" [ref=f66e272]:
+                    - button "추가 작업" [ref=f66e273] [cursor=pointer]
+          - listitem [ref=f66e278]:
+            - group "핀 카드" [ref=f66e283]:
+              - generic [ref=f66e285]:
+                - link "Controle Vídeo Game em Feltro 핀 페이지" [ref=f66e287] [cursor=pointer]:
+                  - /url: /pin/745064332109754180/
+                  - 'img "포함된 내용: artesanato em feltro." [ref=f66e297]'
+                - generic [ref=f66e302]:
+                  - heading [level=2] [ref=f66e308]:
+                    - link "Controle Vídeo Game em Feltro" [ref=f66e310] [cursor=pointer]:
+                      - /url: /pin/745064332109754180/
+                  - generic "추가 작업" [ref=f66e313]:
+                    - button "추가 작업" [ref=f66e314] [cursor=pointer]
+          - listitem [ref=f66e319]:
+            - group "핀 카드" [ref=f66e324]:
+              - generic [ref=f66e326]:
+                - link "Pastel Game Controller Keychain | Gamer Beaded Charm Accessory 핀 페이지" [ref=f66e328] [cursor=pointer]:
+                  - /url: /pin/4606408456680404864/
+                  - 'img "포함된 이미지: Pastel Game Controller Keychain | Gamer Beaded Charm Accessory" [ref=f66e338]'
+                - generic [ref=f66e343]:
+                  - generic [ref=f66e344]:
+                    - heading [level=2] [ref=f66e349]:
+                      - link "Pastel Game Controller Keychain | Gamer Beaded Charm Accessory" [ref=f66e351] [cursor=pointer]:
+                        - /url: /pin/4606408456680404864/
+                    - link "Etsy" [ref=f66e354] [cursor=pointer]:
+                      - /url: /etsy/
+                      - generic "Etsy" [ref=f66e361]
+                  - generic "추가 작업" [ref=f66e364]:
+                    - button "추가 작업" [ref=f66e365] [cursor=pointer]
+          - listitem [ref=f66e370]:
+            - group "핀 카드" [ref=f66e375]:
+              - generic [ref=f66e377]:
+                - 'link "New Video Game Lover Keychain | Color: Black/Silver | Size: Os 핀 페이지" [ref=f66e379] [cursor=pointer]':
+                  - /url: /pin/4598879037317441920/
+                  - 'img "포함된 이미지: New Video Game Lover Keychain | Color: Black/Silver | Size: Os" [ref=f66e389]'
+                - generic [ref=f66e394]:
+                  - generic [ref=f66e395]:
+                    - heading [level=2] [ref=f66e400]:
+                      - 'link "New Video Game Lover Keychain | Color: Black/Silver | Size: Os" [ref=f66e402] [cursor=pointer]':
+                        - /url: /pin/4598879037317441920/
+                    - link "Poshmark" [ref=f66e405] [cursor=pointer]:
+                      - /url: /poshmark/
+                      - generic "Poshmark" [ref=f66e412]
+                  - generic "추가 작업" [ref=f66e415]:
+                    - button "추가 작업" [ref=f66e416] [cursor=pointer]
+          - listitem [ref=f66e421]:
+            - group "핀 카드" [ref=f66e426]:
+              - generic [ref=f66e428]:
+                - link "Handmade Kawaii Game Controller Phone Charm - Y2K Mobile Accessory 핀 페이지" [ref=f66e430] [cursor=pointer]:
+                  - /url: /pin/4599793781359283584/
+                  - 'img "포함된 이미지: Handmade Kawaii Game Controller Phone Charm - Y2K Mobile Accessory" [ref=f66e440]'
+                - generic [ref=f66e445]:
+                  - generic [ref=f66e446]:
+                    - heading [level=2] [ref=f66e451]:
+                      - link "Handmade Kawaii Game Controller Phone Charm - Y2K Mobile Accessory" [ref=f66e453] [cursor=pointer]:
+                        - /url: /pin/4599793781359283584/
+                    - link "Etsy" [ref=f66e456] [cursor=pointer]:
+                      - /url: /etsy/
+                      - generic "Etsy" [ref=f66e463]
+                  - generic "추가 작업" [ref=f66e466]:
+                    - button "추가 작업" [ref=f66e467] [cursor=pointer]
+          - listitem [ref=f66e472]:
+            - group "핀 카드" [ref=f66e477]:
+              - generic [ref=f66e479]:
+                - link "Wii Remote Fidget Keychain 핀 페이지" [ref=f66e481] [cursor=pointer]:
+                  - /url: /pin/700380179585420939/
+                  - img "포함된 이미지:" [ref=f66e491]
+                - generic "추가 작업" [ref=f66e500]:
+                  - button "추가 작업" [ref=f66e501] [cursor=pointer]
+          - listitem [ref=f66e506]:
+            - group "핀 카드" [ref=f66e511]:
+              - generic [ref=f66e513]:
+                - link "💖Purple Game Controller Keychain 핀 페이지" [ref=f66e515] [cursor=pointer]:
+                  - /url: /pin/842736149069672351/
+                  - 'img "포함된 내용: 💖Purple Game Controller Keychain" [ref=f66e525]'
+                - generic [ref=f66e530]:
+                  - heading [level=2] [ref=f66e536]:
+                    - link "💖Purple Game Controller Keychain" [ref=f66e538] [cursor=pointer]:
+                      - /url: /pin/842736149069672351/
+                  - generic "추가 작업" [ref=f66e541]:
+                    - button "추가 작업" [ref=f66e542] [cursor=pointer]
+          - listitem [ref=f66e547]:
+            - group "핀 카드" [ref=f66e553]:
+              - generic [ref=f66e555]:
+                - generic [ref=f66e556]:
+                  - 'link "Wiichains!! 🎮🖲️ - Preorder for the Wii remote keychains will be available on Friday August 7th at 3:00 PM CST!! ೀ⋆｡˚ #trinkets#wii#retro#trinketcollection#tomodachilife 핀 페이지" [ref=f66e557] [cursor=pointer]':
+                    - /url: /pin/582371795616805514/
+                    - generic [ref=f66e564]:
+                      - 'img "Wiichains!! 🎮🖲️ - Preorder for the Wii remote keychains will be available on Friday August 7th at 3:00 PM CST!! ೀ⋆｡˚ #trinkets#wii#retro#trinketcollection#tomodachilife" [ref=f66e568]'
+                      - 'img "Wiichains!! 🎮🖲️ - Preorder for the Wii remote keychains will be available on Friday August 7th at 3:00 PM CST!! ೀ⋆｡˚ #trinkets#wii#retro#trinketcollection#tomodachilife" [ref=f66e572]'
+                      - 'img "Wiichains!! 🎮🖲️ - Preorder for the Wii remote keychains will be available on Friday August 7th at 3:00 PM CST!! ೀ⋆｡˚ #trinkets#wii#retro#trinketcollection#tomodachilife" [ref=f66e576]'
+                      - 'img "Wiichains!! 🎮🖲️ - Preorder for the Wii remote keychains will be available on Friday August 7th at 3:00 PM CST!! ೀ⋆｡˚ #trinkets#wii#retro#trinketcollection#tomodachilife" [ref=f66e580]'
+                      - 'img "Wiichains!! 🎮🖲️ - Preorder for the Wii remote keychains will be available on Friday August 7th at 3:00 PM CST!! ೀ⋆｡˚ #trinkets#wii#retro#trinketcollection#tomodachilife" [ref=f66e584]'
+                  - status [ref=f66e585]
+                - generic [ref=f66e588]:
+                  - generic [ref=f66e591]:
+                    - button "5개 슬라이드 중 1번으로 이동" [ref=f66e593] [cursor=pointer]
+                    - button "5개 슬라이드 중 2번으로 이동" [ref=f66e596] [cursor=pointer]
+                    - button "5개 슬라이드 중 3번으로 이동" [ref=f66e599] [cursor=pointer]
+                    - button "5개 슬라이드 중 4번으로 이동" [ref=f66e602] [cursor=pointer]
+                    - button "5개 슬라이드 중 5번으로 이동" [ref=f66e605] [cursor=pointer]
+                  - generic "추가 작업" [ref=f66e612]:
+                    - button "추가 작업" [ref=f66e613] [cursor=pointer]
+          - listitem [ref=f66e618]:
+            - group "핀 카드" [ref=f66e623]:
+              - generic [ref=f66e625]:
+                - link "Game Controller Planner Charm | Resin Gaming Pendant Keychain | Diary, Journal & Pencil Case Accessory | Cute Kawaii Gamer Gift 핀 페이지" [ref=f66e627] [cursor=pointer]:
+                  - /url: /pin/4595430937776980352/
+                  - 'img "포함된 이미지: Game Controller Planner Charm | Resin Gaming Pendant Keychain | Diary, Journal & Pencil Case Accessory | Cute Kawaii Gamer Gift" [ref=f66e637]'
+                - generic [ref=f66e642]:
+                  - generic [ref=f66e643]:
+                    - heading [level=2] [ref=f66e648]:
+                      - link "Game Controller Planner Charm | Resin Gaming Pendant Keychain | Diary, Journal & Pencil Case Accessory | Cute Kawaii Gamer Gift" [ref=f66e650] [cursor=pointer]:
+                        - /url: /pin/4595430937776980352/
+                    - link "EtsyUK" [ref=f66e653] [cursor=pointer]:
+                      - /url: /etsy_UK/
+                      - generic "EtsyUK" [ref=f66e660]
+                  - generic "추가 작업" [ref=f66e663]:
+                    - button "추가 작업" [ref=f66e664] [cursor=pointer]
+          - listitem [ref=f66e669]:
+            - group "핀 카드" [ref=f66e674]:
+              - generic [ref=f66e676]:
+                - link "keychain 핀 페이지" [ref=f66e678] [cursor=pointer]:
+                  - /url: /pin/770960029993260196/
+                  - 'img "포함된 이미지: keychain" [ref=f66e688]'
+                - generic [ref=f66e693]:
+                  - heading [level=2] [ref=f66e699]:
+                    - link "keychain" [ref=f66e701] [cursor=pointer]:
+                      - /url: /pin/770960029993260196/
+                  - generic "추가 작업" [ref=f66e704]:
+                    - button "추가 작업" [ref=f66e705] [cursor=pointer]
+          - listitem [ref=f66e710]:
+            - group "핀 카드" [ref=f66e715]:
+              - generic [ref=f66e717]:
+                - link "Control 핀 페이지" [ref=f66e719] [cursor=pointer]:
+                  - /url: /pin/346073552595011307/
+                  - img "포함된 이미지:" [ref=f66e729]
+                - generic "추가 작업" [ref=f66e738]:
+                  - button "추가 작업" [ref=f66e739] [cursor=pointer]
+          - listitem [ref=f66e744]:
+            - group "핀 카드" [ref=f66e749]:
+              - generic [ref=f66e751]:
+                - link "Depop Women's Accessories 핀 페이지" [ref=f66e753] [cursor=pointer]:
+                  - /url: /pin/4601412282593411392/
+                  - 'img "포함된 이미지: Depop Women''s Accessories" [ref=f66e763]'
+                - generic [ref=f66e768]:
+                  - generic [ref=f66e769]:
+                    - heading [level=2] [ref=f66e774]:
+                      - link "Depop Women's Accessories" [ref=f66e776] [cursor=pointer]:
+                        - /url: /pin/4601412282593411392/
+                    - link "Depop" [ref=f66e779] [cursor=pointer]:
+                      - /url: /depop/
+                      - generic "Depop" [ref=f66e786]
+                  - generic "추가 작업" [ref=f66e789]:
+                    - button "추가 작업" [ref=f66e790] [cursor=pointer]
+          - listitem [ref=f66e795]:
+            - group "핀 카드" [ref=f66e800]:
+              - generic [ref=f66e802]:
+                - link "제목 없음 핀 페이지" [ref=f66e804] [cursor=pointer]:
+                  - /url: /pin/291045194673933153/
+                  - img "포함된 이미지:" [ref=f66e814]
+                - generic "추가 작업" [ref=f66e823]:
+                  - button "추가 작업" [ref=f66e824] [cursor=pointer]
+          - listitem [ref=f66e829]:
+            - group "핀 카드" [ref=f66e834]:
+              - generic [ref=f66e836]:
+                - link "반다이 정품 재고 있음 플레이스테이션 PS 미니 게임 콘솔 컨트롤러 모델 가방 펜던트 참 장식품 우산 장식품 선물 핀 페이지" [ref=f66e838] [cursor=pointer]:
+                  - /url: /pin/4599864178592713280/
+                  - 'img "포함된 이미지: 반다이 정품 재고 있음 플레이스테이션 PS 미니 게임 콘솔 컨트롤러 모델 가방 펜던트 참 장식품 우산 장식품 선물" [ref=f66e848]'
+                - generic [ref=f66e853]:
+                  - generic [ref=f66e854]:
+                    - heading [level=2] [ref=f66e859]:
+                      - link "반다이 정품 재고 있음 플레이스테이션 PS 미니 게임 콘솔 컨트롤러 모델 가방 펜던트 참 장식품 우산 장식품 선물" [ref=f66e861] [cursor=pointer]:
+                        - /url: /pin/4599864178592713280/
+                    - link "AliExpress" [ref=f66e864] [cursor=pointer]:
+                      - /url: /aliexpress/
+                      - generic "AliExpress" [ref=f66e871]
+                  - generic "추가 작업" [ref=f66e874]:
+                    - button "추가 작업" [ref=f66e875] [cursor=pointer]
+          - listitem [ref=f66e880]:
+            - group "핀 카드" [ref=f66e885]:
+              - generic [ref=f66e887]:
+                - link "Cute controller clicker keychain ✨ 핀 페이지" [ref=f66e889] [cursor=pointer]:
+                  - /url: /pin/1115696507722317537/
+                  - 'img "포함된 이미지: Cute controller clicker keychain ✨" [ref=f66e899]'
+                - generic [ref=f66e904]:
+                  - heading [level=2] [ref=f66e910]:
+                    - link "Cute controller clicker keychain ✨" [ref=f66e912] [cursor=pointer]:
+                      - /url: /pin/1115696507722317537/
+                  - generic "추가 작업" [ref=f66e915]:
+                    - button "추가 작업" [ref=f66e916] [cursor=pointer]
+          - listitem [ref=f66e921]:
+            - group "핀 카드" [ref=f66e926]:
+              - generic [ref=f66e928]:
+                - link "제목 없음 핀 페이지" [ref=f66e930] [cursor=pointer]:
+                  - /url: /pin/997617755009917856/
+                  - img "포함된 이미지:" [ref=f66e940]
+                - generic "추가 작업" [ref=f66e949]:
+                  - button "추가 작업" [ref=f66e950] [cursor=pointer]
+          - listitem [ref=f66e955]:
+            - group "핀 카드" [ref=f66e960]:
+              - generic [ref=f66e962]:
+                - link "Cute Pink Game Like A Girl Controller Acrylic Charm Keychain | Gaming, Gamer Acrylic Keychain | Kawaii Accessories 핀 페이지" [ref=f66e964] [cursor=pointer]:
+                  - /url: /pin/155303888266122447/
+                  - 'img "포함된 이미지: Cute Pink Game Like A Girl Controller Acrylic Charm Keychain | Gaming, Gamer Acrylic Keychain | Kawaii Accessories" [ref=f66e974]'
+                - generic [ref=f66e979]:
+                  - generic [ref=f66e980]:
+                    - heading [level=2] [ref=f66e985]:
+                      - link "Cute Pink Game Like A Girl Controller Acrylic Charm Keychain | Gaming, Gamer Acrylic Keychain | Kawaii Accessories" [ref=f66e987] [cursor=pointer]:
+                        - /url: /pin/155303888266122447/
+                    - link "Etsy" [ref=f66e990] [cursor=pointer]:
+                      - /url: /etsy/
+                      - generic "Etsy" [ref=f66e997]
+                  - generic "추가 작업" [ref=f66e1000]:
+                    - button "추가 작업" [ref=f66e1001] [cursor=pointer]
+          - listitem [ref=f66e1006]
+          - listitem [ref=f66e1010]
+          - listitem [ref=f66e1014]
+          - listitem [ref=f66e1018]
+          - listitem [ref=f66e1022]
+          - listitem [ref=f66e1026]
+          - listitem [ref=f66e1030]
+          - listitem [ref=f66e1034]
+          - listitem [ref=f66e1038]
+  - generic:
+    - contentinfo "꼬리말"

@@ -1,0 +1,229 @@
+- generic [ref=f116e5]:
+  - navigation [ref=f116e6]:
+    - generic [ref=f116e7]:
+      - generic [ref=f116e8]:
+        - link "Unsplash 홈" [ref=f116e9] [cursor=pointer]:
+          - /url: /ko
+          - img "Unsplash 홈" [ref=f116e10]
+        - link "사진" [ref=f116e12] [cursor=pointer]:
+          - /url: /ko
+        - link "일러스트" [ref=f116e15] [cursor=pointer]:
+          - /url: /ko/%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8
+      - generic [ref=f116e18]:
+        - button "탐색" [ref=f116e19] [cursor=pointer]
+        - button "컬렉션" [ref=f116e22] [cursor=pointer]
+        - button "다운로드 내역" [ref=f116e25] [cursor=pointer]
+      - button "북마크" [ref=f116e29] [cursor=pointer]
+    - generic [ref=f116e32]:
+      - link "로그인 / 가입" [ref=f116e33] [cursor=pointer]:
+        - /url: /ko/%EB%A1%9C%EA%B7%B8%EC%9D%B8?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EC%25B0%25BD%25EB%25AC%25B8%25EC%259D%25B4-%25EB%25A7%258E%25EA%25B3%25A0-%25EB%258B%25A4%25EC%25B1%2584%25EB%25A1%259C%25EC%259A%25B4-%25EC%25A0%2595%25EC%2582%25AC%25EA%25B0%2581%25ED%2598%2595-%25EC%259E%25A5%25EC%258B%259D%25EC%259D%25B4-%25EC%259E%2588%25EB%258A%2594-%25ED%2598%2584%25EB%258C%2580%25EC%25A0%2581%25EC%259D%25B8-%25EA%25B1%25B4%25EB%25AC%25BC-%25EC%2599%25B8%25EA%25B4%2580%25EC%259E%2585%25EB%258B%2588%25EB%258B%25A4-IxVqSwEQqC4
+      - button "언어" [ref=f116e36] [cursor=pointer]
+      - button "메뉴" [ref=f116e39] [cursor=pointer]
+  - generic [ref=f116e42]:
+    - generic [ref=f116e43]:
+      - navigation [ref=f116e44]:
+        - search "사이트 전체에서 이미지 찾기" [ref=f116e46]:
+          - button "Unsplash 검색" [ref=f116e47] [cursor=pointer]
+          - combobox [ref=f116e50]:
+            - searchbox "Unsplash 검색" [ref=f116e51]
+            - listbox
+          - button "시각적 검색" [ref=f116e53] [cursor=pointer]
+        - generic [ref=f116e56]:
+          - link "Unsplash+ 구독" [ref=f116e57] [cursor=pointer]:
+            - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4
+          - link "로그인" [ref=f116e58] [cursor=pointer]:
+            - /url: /ko/%EB%A1%9C%EA%B7%B8%EC%9D%B8?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EC%25B0%25BD%25EB%25AC%25B8%25EC%259D%25B4-%25EB%25A7%258E%25EA%25B3%25A0-%25EB%258B%25A4%25EC%25B1%2584%25EB%25A1%259C%25EC%259A%25B4-%25EC%25A0%2595%25EC%2582%25AC%25EA%25B0%2581%25ED%2598%2595-%25EC%259E%25A5%25EC%258B%259D%25EC%259D%25B4-%25EC%259E%2588%25EB%258A%2594-%25ED%2598%2584%25EB%258C%2580%25EC%25A0%2581%25EC%259D%25B8-%25EA%25B1%25B4%25EB%25AC%25BC-%25EC%2599%25B8%25EA%25B4%2580%25EC%259E%2585%25EB%258B%2588%25EB%258B%25A4-IxVqSwEQqC4
+        - button "이미지 제출" [ref=f116e60] [cursor=pointer]
+      - generic [ref=f116e61]:
+        - generic [ref=f116e62]:
+          - banner [ref=f116e64]:
+            - generic [ref=f116e66]:
+              - link [ref=f116e67] [cursor=pointer]:
+                - /url: /ko/@marcuslenk
+              - generic [ref=f116e70]:
+                - link "Marcus Lenk" [ref=f116e71] [cursor=pointer]:
+                  - /url: /ko/@marcuslenk
+                - link "고용 가능" [ref=f116e73] [cursor=pointer]:
+                  - /url: /ko/@marcuslenk
+            - generic [ref=f116e76]:
+              - button "북마크" [ref=f116e77] [cursor=pointer]
+              - button "컬렉션에 추가" [ref=f116e80] [cursor=pointer]
+              - button "이미지 편집" [ref=f116e83] [cursor=pointer]
+              - generic [ref=f116e87]:
+                - link "무료 다운로드" [ref=f116e88] [cursor=pointer]:
+                  - /url: https://unsplash.com/photos/IxVqSwEQqC4/download?force=true
+                - button "다운로드 크기 선택" [ref=f116e90] [cursor=pointer]
+          - button "이 이미지 확대" [ref=f116e96]:
+            - img "창문이 많고 다채로운 정사각형 장식이 있는 현대적인 건물 외관입니다" [ref=f116e97]
+          - generic [ref=f116e98]:
+            - generic [ref=f116e99]:
+              - generic [ref=f116e100]:
+                - generic [ref=f116e101]:
+                  - heading "조회수" [level=3] [ref=f116e102]
+                  - text: 4,714
+                - generic [ref=f116e103]:
+                  - heading "다운로드" [level=3] [ref=f116e104]
+                  - text: "30"
+              - generic [ref=f116e105]:
+                - button "이 이미지 공유" [ref=f116e106] [cursor=pointer]:
+                  - generic [ref=f116e109]: 공유
+                - button "이 이미지 관련 통계" [ref=f116e110] [cursor=pointer]:
+                  - generic [ref=f116e113]: 정보
+                - button "더 많은 작업" [ref=f116e114] [cursor=pointer]
+            - generic [ref=f116e118]:
+              - heading "창문이 많고 다채로운 정사각형 장식이 있는 현대적인 건물 외관입니다" [level=1] [ref=f116e120]
+              - paragraph [ref=f116e124]: Deutschland Berlin에서 Marcus Lenk(@marcuslenk)의 이 무료 도시, 건축학, 도시의 및 윈도우 HD 사진 다운로드
+              - generic [ref=f116e126]:
+                - generic [ref=f116e127]: Berlin, Deutschland
+                - generic [ref=f116e136]:
+                  - time [ref=f116e137]: 2026년 6월 6일
+                  - text: 에 게시됨
+                - button "NIKON CORPORATION, NIKON Z 7" [ref=f116e142] [cursor=pointer]
+                - generic [ref=f116e146]:
+                  - link "Unsplash 라이선스" [ref=f116e147] [cursor=pointer]:
+                    - /url: /ko/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4
+                  - text: 하에서 무료로 사용 가능
+            - generic [ref=f116e149]:
+              - link "도시" [ref=f116e150] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EB%8F%84%EC%8B%9C
+              - link "건축학" [ref=f116e151] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EA%B1%B4%EC%B6%95%ED%95%99
+              - link "도시의" [ref=f116e152] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EB%8F%84%EC%8B%9C%EC%9D%98
+              - link "윈도우" [ref=f116e153] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%9C%88%EB%8F%84%EC%9A%B0
+              - link "기하학적 패턴" [ref=f116e154] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EA%B8%B0%ED%95%98%ED%95%99%EC%A0%81-%ED%8C%A8%ED%84%B4
+              - link "현대 건축" [ref=f116e155] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%ED%98%84%EB%8C%80-%EA%B1%B4%EC%B6%95
+              - link "아파트 건물" [ref=f116e156] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%95%84%ED%8C%8C%ED%8A%B8-%EA%B1%B4%EB%AC%BC
+              - link "도시 경관" [ref=f116e157] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EB%8F%84%EC%8B%9C-%EA%B2%BD%EA%B4%80
+              - link "주거용 건물" [ref=f116e158] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%A3%BC%EA%B1%B0%EC%9A%A9-%EA%B1%B4%EB%AC%BC
+              - link "외관" [ref=f116e159] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%99%B8%EA%B4%80
+              - link "아키텍처 세부 정보" [ref=f116e160] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%B8%EB%B6%80-%EC%A0%95%EB%B3%B4
+              - link "건물 외관" [ref=f116e161] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EA%B1%B4%EB%AC%BC-%EC%99%B8%EA%B4%80
+              - link "건물 외관" [ref=f116e162] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EA%B1%B4%EB%AC%BC-%EC%99%B8%EA%B4%80
+              - link "주택 개발" [ref=f116e163] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%A3%BC%ED%83%9D-%EA%B0%9C%EB%B0%9C
+              - link "콘크리트 건물" [ref=f116e164] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%BD%98%ED%81%AC%EB%A6%AC%ED%8A%B8-%EA%B1%B4%EB%AC%BC
+              - link "하우스" [ref=f116e165] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%ED%95%98%EC%9A%B0%EC%8A%A4
+              - link "외관 디자인" [ref=f116e166] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EC%99%B8%EA%B4%80-%EB%94%94%EC%9E%90%EC%9D%B8
+              - link "도시 주택" [ref=f116e167] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%EB%8F%84%EC%8B%9C-%EC%A3%BC%ED%83%9D
+              - link "현대 주택" [ref=f116e168] [cursor=pointer]:
+                - /url: /ko/s/%EC%82%AC%EC%A7%84/%ED%98%84%EB%8C%80-%EC%A3%BC%ED%83%9D
+        - generic [ref=f116e171]:
+          - paragraph [ref=f116e174]: iStock에서 프리미엄 관련 이미지 찾아보기 | 코드 UNSPLASH20로 20% 할인 혜택 받기
+          - generic [ref=f116e185]:
+            - heading "관련 이미지" [level=4] [ref=f116e187]
+            - generic [ref=f116e191]:
+              - generic [ref=f116e192]:
+                - figure [ref=f116e193]:
+                  - link [ref=f116e196]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EA%B3%A0%EC%B8%B5-%EA%B1%B4%EB%AC%BC-VqQMgt72-u4
+                    - img "고층 건물" [ref=f116e197]
+                - figure [ref=f116e198]:
+                  - link [ref=f116e201]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EC%B0%BD%EB%AC%B8%EC%9D%B4%EC%9E%88%EB%8A%94-%EB%91%90-%EA%B0%9C%EC%9D%98-%EA%B1%B4%EB%AC%BC-fQNWYAFsGhI
+                    - img "창문이있는 두 개의 건물" [ref=f116e202]
+                - figure [ref=f116e203]:
+                  - generic [ref=f116e205]:
+                    - link [ref=f116e206]:
+                      - /url: /ko/%EC%82%AC%EC%A7%84/%EC%B0%BD%EB%AC%B8%EC%9D%B4-%EC%9E%88%EB%8A%94-%ED%98%84%EB%8C%80%EC%8B%9D-%EC%98%A4%ED%94%BC%EC%8A%A4-%EB%B9%8C%EB%94%A9-%EC%99%B8%EA%B4%80-PHRRmRhzAsU
+                      - img "회색 석조 패널과 직사각형 창문이 줄지어 있는 현대적인 오피스 빌딩 외관입니다" [ref=f116e207]
+                    - link [ref=f116e208] [cursor=pointer]:
+                      - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EC%25B0%25BD%25EB%25AC%25B8%25EC%259D%25B4-%25EC%259E%2588%25EB%258A%2594-%25ED%2598%2584%25EB%258C%2580%25EC%258B%259D-%25EC%2598%25A4%25ED%2594%25BC%25EC%258A%25A4-%25EB%25B9%258C%25EB%2594%25A9-%25EC%2599%25B8%25EA%25B4%2580-PHRRmRhzAsU
+                - figure [ref=f116e211]:
+                  - link [ref=f116e214]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EA%B1%B0%EB%A6%AC-%EC%98%86%EC%97%90-%EC%B0%BD%EB%AC%B8%EC%9D%B4-%EB%A7%8E%EC%9D%80-%EA%B3%A0%EC%B8%B5-%EA%B1%B4%EB%AC%BC-z3MBet-qxC4
+                    - img "거리 옆에 창문이 많은 고층 건물" [ref=f116e215]
+                - figure [ref=f116e216]:
+                  - link [ref=f116e219]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EB%82%AE%EC%97%90%EB%8A%94-%ED%9D%B0%EC%83%89-%EC%BD%98%ED%81%AC%EB%A6%AC%ED%8A%B8-%EA%B1%B4%EB%AC%BC-xsYO5nAHKdw
+                    - img "낮에는 흰색 콘크리트 건물" [ref=f116e220]
+                - figure [ref=f116e221]:
+                  - generic [ref=f116e223]:
+                    - link [ref=f116e224]:
+                      - /url: /ko/%EC%82%AC%EC%A7%84/%EA%B7%B8-%EC%98%86%EC%97%90-%EC%B0%BD%EB%AC%B8%EC%9D%B4-%EB%A7%8E%EC%9D%80-%EA%B3%A0%EC%B8%B5-%EA%B1%B4%EB%AC%BC-QAg5uCHgzvc
+                      - img "그 옆에 창문이 많은 고층 건물" [ref=f116e225]
+                    - link [ref=f116e226] [cursor=pointer]:
+                      - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EA%25B7%25B8-%25EC%2598%2586%25EC%2597%2590-%25EC%25B0%25BD%25EB%25AC%25B8%25EC%259D%25B4-%25EB%25A7%258E%25EC%259D%2580-%25EA%25B3%25A0%25EC%25B8%25B5-%25EA%25B1%25B4%25EB%25AC%25BC-QAg5uCHgzvc
+                - figure [ref=f116e229]:
+                  - link [ref=f116e232]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EB%A7%8E%EC%9D%80-%EC%B0%BD%EB%AC%B8%EA%B3%BC-%EB%85%B9%EC%83%89-%EC%9E%8E%EC%9D%B4-%EC%9E%88%EB%8A%94-%ED%98%84%EB%8C%80%EC%A0%81%EC%9D%B8-%EA%B1%B4%EB%AC%BC-%EC%99%B8%EA%B4%80-IfbbRqBD96s
+                    - img "많은 창문과 녹색 잎이 있는 현대적인 건물 외관" [ref=f116e233]
+              - generic [ref=f116e234]:
+                - figure [ref=f116e235]:
+                  - link [ref=f116e238]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%ED%9A%8C%EC%83%89-%EA%B1%B4%EB%AC%BC%EC%9D%98-%EA%B1%B4%EC%B6%95-%EC%82%AC%EC%A7%84-5j4IphSSRV4
+                    - img "회색 건물의 건축 사진" [ref=f116e239]
+                - figure [ref=f116e240]:
+                  - generic [ref=f116e242]:
+                    - link [ref=f116e243]:
+                      - /url: /ko/%EC%82%AC%EC%A7%84/%ED%9D%90%EB%A6%B0-%ED%95%98%EB%8A%98%EC%9D%84-%EB%B0%B0%EA%B2%BD%EC%9C%BC%EB%A1%9C-%ED%95%9C-%ED%98%84%EB%8C%80%EC%A0%81%EC%9D%B8-%EC%95%84%ED%8C%8C%ED%8A%B8-%EA%B1%B4%EB%AC%BC%EC%9E%85%EB%8B%88%EB%8B%A4-DY54wlGaBMg
+                      - img "흐린 하늘을 배경으로 한 현대적인 아파트 건물입니다" [ref=f116e244]
+                    - link [ref=f116e245] [cursor=pointer]:
+                      - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25ED%259D%2590%25EB%25A6%25B0-%25ED%2595%2598%25EB%258A%2598%25EC%259D%2584-%25EB%25B0%25B0%25EA%25B2%25BD%25EC%259C%25BC%25EB%25A1%259C-%25ED%2595%259C-%25ED%2598%2584%25EB%258C%2580%25EC%25A0%2581%25EC%259D%25B8-%25EC%2595%2584%25ED%258C%258C%25ED%258A%25B8-%25EA%25B1%25B4%25EB%25AC%25BC%25EC%259E%2585%25EB%258B%2588%25EB%258B%25A4-DY54wlGaBMg
+                - figure [ref=f116e248]:
+                  - link [ref=f116e251]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EB%82%AE%EC%97%90%EB%8A%94-%ED%9D%B0%EC%83%89-%EC%BD%98%ED%81%AC%EB%A6%AC%ED%8A%B8-%EA%B1%B4%EB%AC%BC-JLaFcIipP10
+                    - img "낮에는 흰색 콘크리트 건물" [ref=f116e252]
+                - figure [ref=f116e253]:
+                  - link [ref=f116e256]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EB%A7%8E%EC%9D%80-%EC%B0%BD%EB%AC%B8%EA%B3%BC-%EC%8B%9C%EA%B3%84%EA%B0%80-%EC%9E%88%EB%8A%94-%ED%81%B0-%EA%B1%B4%EB%AC%BC-hOhJNUAtToE
+                    - img "많은 창문과 시계가 있는 큰 건물" [ref=f116e257]
+                - figure [ref=f116e258]:
+                  - link [ref=f116e261]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EB%82%AE%EC%97%90%EB%8A%94-%ED%9D%B0%EC%83%89-%EC%BD%98%ED%81%AC%EB%A6%AC%ED%8A%B8-%EA%B1%B4%EB%AC%BC-jh15_z2NzoU
+                    - img "낮에는 흰색 콘크리트 건물" [ref=f116e262]
+                - figure [ref=f116e263]:
+                  - generic [ref=f116e265]:
+                    - link [ref=f116e266]:
+                      - /url: /ko/%EC%82%AC%EC%A7%84/%EC%88%98%EB%A7%8E%EC%9D%80-%EC%B0%BD%EB%AC%B8%EC%9D%B4-%EC%A4%84%EC%A7%80%EC%96%B4-%EC%9E%88%EB%8A%94-%EA%B1%B4%EB%AC%BC-%EC%99%B8%EA%B4%80-RL0Ccu_Wz_k
+                      - img "수많은 창문이 줄지어 있는 건물 외관" [ref=f116e267]
+                    - link [ref=f116e268] [cursor=pointer]:
+                      - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EC%2588%2598%25EB%25A7%258E%25EC%259D%2580-%25EC%25B0%25BD%25EB%25AC%25B8%25EC%259D%25B4-%25EC%25A4%2584%25EC%25A7%2580%25EC%2596%25B4-%25EC%259E%2588%25EB%258A%2594-%25EA%25B1%25B4%25EB%25AC%25BC-%25EC%2599%25B8%25EA%25B4%2580-RL0Ccu_Wz_k
+              - generic [ref=f116e271]:
+                - figure [ref=f116e272]:
+                  - link [ref=f116e275]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%ED%9D%B0%EC%83%89%EA%B3%BC-%ED%8C%8C%EB%9E%80%EC%83%89-%EC%BD%98%ED%81%AC%EB%A6%AC%ED%8A%B8-%EA%B1%B4%EB%AC%BC-p69DxT-uMFI
+                    - img "흰색과 파란색 콘크리트 건물" [ref=f116e276]
+                - figure [ref=f116e277]:
+                  - link [ref=f116e280]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EC%B0%BD%EB%AC%B8%EC%9D%B4-%EB%A7%8E%EC%9D%80-%EA%B1%B4%EB%AC%BC-IjzFEvFAiNk
+                    - img "창문이 많은 건물" [ref=f116e281]
+                - figure [ref=f116e282]:
+                  - link [ref=f116e285]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%ED%98%84%EB%8C%80%EC%A0%81%EC%9D%B8-%EA%B1%B4%EB%AC%BC%EC%9D%98-%EC%99%B8%EA%B4%80%EA%B3%BC-%EA%B1%B4%EC%B6%95-H_ec5QIo1ck
+                    - img "현대적인 건물의 외관과 건축" [ref=f116e286]
+                - figure [ref=f116e287]:
+                  - link [ref=f116e290]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EC%B0%BD%EB%AC%B8%EC%9D%B4-%EB%A7%8E%EC%9D%80-%EA%B1%B4%EB%AC%BC-_gqC-3QtqB0
+                    - img "창문이 많은 건물" [ref=f116e291]
+                - figure [ref=f116e292]:
+                  - generic [ref=f116e294]:
+                    - link [ref=f116e295]:
+                      - /url: /ko/%EC%82%AC%EC%A7%84/%EB%91%90-%EA%B0%9C%EC%9D%98-%EC%B0%BD%EB%AC%B8%EA%B3%BC-%EC%8B%9C%EA%B3%84%EA%B0%80-%EC%9E%88%EB%8A%94-%EB%86%92%EC%9D%80-%ED%9D%B0%EC%83%89-%EA%B1%B4%EB%AC%BC-hNQAWN4t99A
+                      - img "두 개의 창문과 시계가 있는 높은 흰색 건물" [ref=f116e296]
+                    - link [ref=f116e297] [cursor=pointer]:
+                      - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EB%2591%2590-%25EA%25B0%259C%25EC%259D%2598-%25EC%25B0%25BD%25EB%25AC%25B8%25EA%25B3%25BC-%25EC%258B%259C%25EA%25B3%2584%25EA%25B0%2580-%25EC%259E%2588%25EB%258A%2594-%25EB%2586%2592%25EC%259D%2580-%25ED%259D%25B0%25EC%2583%2589-%25EA%25B1%25B4%25EB%25AC%25BC-hNQAWN4t99A
+                - figure [ref=f116e300]:
+                  - link [ref=f116e303]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EB%82%98%EB%AC%B4-%EC%98%86%EC%97%90-%EC%B0%BD%EB%AC%B8%EC%9D%B4-%EB%A7%8E%EC%9D%80-%EA%B3%A0%EC%B8%B5-%EA%B1%B4%EB%AC%BC-5du8cZ8z-S8
+                    - img "나무 옆에 창문이 많은 고층 건물" [ref=f116e304]
+                - figure [ref=f116e305]:
+                  - link [ref=f116e308]:
+                    - /url: /ko/%EC%82%AC%EC%A7%84/%EC%B0%BD%EB%AC%B8%EC%9D%B4%EC%9E%88%EB%8A%94-%ED%81%B0-%ED%9D%B0%EC%83%89%EA%B3%BC-%EA%B2%80%EC%9D%80-%EC%83%89-%EA%B1%B4%EB%AC%BC-4farlNHw5po
+                    - img "창문이있는 큰 흰색과 검은 색 건물" [ref=f116e309]
+    - generic:
+      - region "Notifications"

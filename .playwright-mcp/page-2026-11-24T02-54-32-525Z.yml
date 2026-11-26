@@ -1,0 +1,347 @@
+- generic [ref=f28e4]:
+  - banner:
+    - link "콘텐츠로 건너뛰기":
+      - /url: "#"
+    - generic [ref=f28e13]:
+      - generic [ref=f28e15]:
+        - generic [ref=f28e16]:
+          - combobox "검색" [ref=f28e18]: cake charm ornament clay
+          - generic [ref=f28e19]:
+            - button "검색 입력 삭제" [ref=f28e23] [cursor=pointer]
+            - generic "이미지 업로드" [ref=f28e30]:
+              - button "Pinterest 렌즈" [ref=f28e31] [cursor=pointer]
+        - button "모든 핀 드롭다운" [ref=f28e38] [cursor=pointer]:
+          - generic [ref=f28e40]:
+            - generic [ref=f28e41]: 모든 핀
+            - img "드롭다운" [ref=f28e43]
+      - link "내 프로필" [ref=f28e49] [cursor=pointer]:
+        - /url: /wjsgown135/
+        - img [ref=f28e56]:
+          - generic [ref=f28e57]: 전
+      - button "계정" [ref=f28e61] [cursor=pointer]
+  - navigation [ref=f28e66]:
+    - generic [ref=f28e68]:
+      - generic [ref=f28e69]:
+        - generic "홈" [ref=f28e73]:
+          - link "홈" [ref=f28e74] [cursor=pointer]:
+            - /url: /
+        - generic "홈" [ref=f28e81]:
+          - link "홈" [ref=f28e82] [cursor=pointer]:
+            - /url: /
+        - generic "내 보드" [ref=f28e89]:
+          - link "내 보드" [ref=f28e90] [cursor=pointer]:
+            - /url: /wjsgown135/
+        - generic "만들기" [ref=f28e97]:
+          - button "만들기" [ref=f28e98] [cursor=pointer]
+        - generic "업데이트" [ref=f28e107]:
+          - 'button "업데이트: 283개 알림" [ref=f28e108] [cursor=pointer]'
+        - generic "메시지" [ref=f28e117]:
+          - button "메시지" [ref=f28e118] [cursor=pointer]
+      - generic "설정 및 지원" [ref=f28e127]:
+        - button "설정 및 지원" [ref=f28e128] [cursor=pointer]
+  - generic:
+    - complementary "꼬리말 부동 버튼"
+  - main [ref=f28e133]:
+    - generic [ref=f28e136]:
+      - heading "검색 결과 페이지" [level=1] [ref=f28e138]
+      - region "필터 및 세분화 검색" [ref=f28e142]:
+        - button "필터 표시" [ref=f28e151] [cursor=pointer]
+      - generic [ref=f28e162]:
+        - generic [ref=f28e163]: cake charm ornament clay 검색 결과를 추가로 불러오는 중
+        - list [ref=f28e168]:
+          - listitem [ref=f28e169]:
+            - group "핀 카드" [ref=f28e174]:
+              - generic [ref=f28e176]:
+                - link "제목 없음 핀 페이지" [ref=f28e178] [cursor=pointer]:
+                  - /url: /pin/774478467211394965/
+                  - img "포함된 이미지:" [ref=f28e188]
+                - generic "추가 작업" [ref=f28e197]:
+                  - button "추가 작업" [ref=f28e198] [cursor=pointer]
+          - listitem [ref=f28e203]:
+            - group "핀 카드" [ref=f28e208]:
+              - generic [ref=f28e210]:
+                - link "temu.com" [ref=f28e214] [cursor=pointer]:
+                  - /url: https://www.temu.com/ul/kuiper/un3.html?subj=dpa-un&_bg_fs=1&_p_jump_id=1082&_x_vst_scene=adg&goods_id=607153200952815&adg_ctx=a-83bb758b~c-0a92cdee&_p_rfs=1&_x_ads_channel=pinterest&_x_ads_creative_id=4260608657129&_x_ads_id=2680082645523&_x_ads_set=626753445840&_x_ads_sub_channel=shopping&_x_ns_catalog_id=1531572374380&_x_ns_creative=4260608657129&_x_ns_gid=607153200952815&_x_ns_product_id=115040430592034&_x_ns_prz_type=101&locale_override=185~~KRW&utm_campaign=626753445840&utm_medium=PaidSocial&utm_source=Pinterest&utm_content=2680082645523&pp=0
+                  - 'img "포함된 이미지: Temu | 1개 3D 프린팅 케이크 캔들 링" [ref=f28e225]'
+                - generic [ref=f28e229]:
+                  - generic [ref=f28e230]:
+                    - heading [level=2] [ref=f28e235]:
+                      - link "Temu | 1개 3D 프린팅 케이크 캔들 링 몽환적인 케이크 장식 착용 가능한 손가락 반지 정교한 생일 선물 주얼리(캔들 미포함)" [ref=f28e239] [cursor=pointer]:
+                        - /url: https://www.temu.com/ul/kuiper/un3.html?subj=dpa-un&_bg_fs=1&_p_jump_id=1082&_x_vst_scene=adg&goods_id=607153200952815&adg_ctx=a-83bb758b~c-0a92cdee&_p_rfs=1&_x_ads_channel=pinterest&_x_ads_creative_id=4260608657129&_x_ads_id=2680082645523&_x_ads_set=626753445840&_x_ads_sub_channel=shopping&_x_ns_catalog_id=1531572374380&_x_ns_creative=4260608657129&_x_ns_gid=607153200952815&_x_ns_product_id=115040430592034&_x_ns_prz_type=101&locale_override=185~~KRW&utm_campaign=626753445840&utm_medium=PaidSocial&utm_source=Pinterest&utm_content=2680082645523&pp=0
+                    - link "Temu_Korea 후원 핀" [ref=f28e243] [cursor=pointer]:
+                      - /url: /ads_fb40/
+                      - generic [ref=f28e245]:
+                        - generic [ref=f28e246]: Temu_Korea
+                        - generic [ref=f28e247]: 후원 핀
+                  - generic "추가 작업" [ref=f28e255]:
+                    - button "추가 작업" [ref=f28e256] [cursor=pointer]
+          - listitem [ref=f28e261]:
+            - group "핀 카드" [ref=f28e266]:
+              - generic [ref=f28e268]:
+                - link "Cake Ornament 핀 페이지" [ref=f28e270] [cursor=pointer]:
+                  - /url: /pin/43347215160591867/
+                  - 'img "포함된 이미지: Cake Ornament" [ref=f28e280]'
+                - generic [ref=f28e285]:
+                  - heading [level=2] [ref=f28e291]:
+                    - link "Cake Ornament" [ref=f28e293] [cursor=pointer]:
+                      - /url: /pin/43347215160591867/
+                  - generic "추가 작업" [ref=f28e296]:
+                    - button "추가 작업" [ref=f28e297] [cursor=pointer]
+          - listitem [ref=f28e302]:
+            - group "핀 카드" [ref=f28e307]:
+              - generic [ref=f28e309]:
+                - link "Fig Days Collective 핀 페이지" [ref=f28e311] [cursor=pointer]:
+                  - /url: /pin/4591912527727204416/
+                  - 'img "포함된 이미지: Fig Days Collective" [ref=f28e321]'
+                - generic [ref=f28e326]:
+                  - heading [level=2] [ref=f28e332]:
+                    - link "Fig Days Collective" [ref=f28e334] [cursor=pointer]:
+                      - /url: /pin/4591912527727204416/
+                  - generic "추가 작업" [ref=f28e337]:
+                    - button "추가 작업" [ref=f28e338] [cursor=pointer]
+          - listitem [ref=f28e343]:
+            - group "핀 카드" [ref=f28e348]:
+              - generic [ref=f28e350]:
+                - link "So cuuute 핀 페이지" [ref=f28e352] [cursor=pointer]:
+                  - /url: /pin/1120411213561353279/
+                  - 'img "포함된 이미지: So cuuute" [ref=f28e362]'
+                - generic [ref=f28e367]:
+                  - heading [level=2] [ref=f28e373]:
+                    - link "So cuuute" [ref=f28e375] [cursor=pointer]:
+                      - /url: /pin/1120411213561353279/
+                  - generic "추가 작업" [ref=f28e378]:
+                    - button "추가 작업" [ref=f28e379] [cursor=pointer]
+          - listitem [ref=f28e384]:
+            - group "핀 카드" [ref=f28e389]:
+              - generic [ref=f28e391]:
+                - link "제목 없음 핀 페이지" [ref=f28e393] [cursor=pointer]:
+                  - /url: /pin/898890406983426276/
+                  - img "포함된 이미지:" [ref=f28e403]
+                - generic "추가 작업" [ref=f28e412]:
+                  - button "추가 작업" [ref=f28e413] [cursor=pointer]
+          - listitem [ref=f28e418]:
+            - group "핀 카드" [ref=f28e423]:
+              - generic [ref=f28e425]:
+                - link "(2) Instagram 핀 페이지" [ref=f28e427] [cursor=pointer]:
+                  - /url: /pin/293578469481296536/
+                  - img "포함된 이미지:" [ref=f28e437]
+                - generic "추가 작업" [ref=f28e446]:
+                  - button "추가 작업" [ref=f28e447] [cursor=pointer]
+          - listitem [ref=f28e452]:
+            - group "핀 카드" [ref=f28e457]:
+              - generic [ref=f28e459]:
+                - link "Alien Cat Strawberry Cake Keychain & Hair Clip Accessory 핀 페이지" [ref=f28e461] [cursor=pointer]:
+                  - /url: /pin/4598949345352161408/
+                  - 'img "포함된 이미지: Alien Cat Strawberry Cake Keychain & Hair Clip Accessory" [ref=f28e471]'
+                - generic [ref=f28e476]:
+                  - generic [ref=f28e477]:
+                    - heading [level=2] [ref=f28e482]:
+                      - link "Alien Cat Strawberry Cake Keychain & Hair Clip Accessory" [ref=f28e484] [cursor=pointer]:
+                        - /url: /pin/4598949345352161408/
+                    - link "Etsy" [ref=f28e487] [cursor=pointer]:
+                      - /url: /etsy/
+                      - generic "Etsy" [ref=f28e494]
+                  - generic "추가 작업" [ref=f28e497]:
+                    - button "추가 작업" [ref=f28e498] [cursor=pointer]
+          - listitem [ref=f28e503]:
+            - group "핀 카드" [ref=f28e508]:
+              - generic [ref=f28e510]:
+                - link "Handmade Strawberry Cake Keychain, Polymer Clay Vintage Charm 핀 페이지" [ref=f28e512] [cursor=pointer]:
+                  - /url: /pin/4605352948224168320/
+                  - 'img "포함된 이미지: Handmade Strawberry Cake Keychain, Polymer Clay Vintage Charm" [ref=f28e522]'
+                - generic [ref=f28e527]:
+                  - generic [ref=f28e528]:
+                    - heading [level=2] [ref=f28e533]:
+                      - link "Handmade Strawberry Cake Keychain, Polymer Clay Vintage Charm" [ref=f28e535] [cursor=pointer]:
+                        - /url: /pin/4605352948224168320/
+                    - link "Etsy" [ref=f28e538] [cursor=pointer]:
+                      - /url: /etsy/
+                      - generic "Etsy" [ref=f28e545]
+                  - generic "추가 작업" [ref=f28e548]:
+                    - button "추가 작업" [ref=f28e549] [cursor=pointer]
+          - listitem [ref=f28e554]:
+            - group "핀 카드" [ref=f28e559]:
+              - generic [ref=f28e561]:
+                - link "handmade by Japanese artist, not mine! 핀 페이지" [ref=f28e563] [cursor=pointer]:
+                  - /url: /pin/822892163208484480/
+                  - 'img "포함된 이미지: handmade by Japanese artist, not mine!" [ref=f28e573]'
+                - generic [ref=f28e578]:
+                  - heading [level=2] [ref=f28e584]:
+                    - link "handmade by Japanese artist, not mine!" [ref=f28e586] [cursor=pointer]:
+                      - /url: /pin/822892163208484480/
+                  - generic "추가 작업" [ref=f28e589]:
+                    - button "추가 작업" [ref=f28e590] [cursor=pointer]
+          - listitem [ref=f28e595]:
+            - group "핀 카드" [ref=f28e600]:
+              - generic [ref=f28e602]:
+                - link "mini patisserie clay 🫶🏻 핀 페이지" [ref=f28e604] [cursor=pointer]:
+                  - /url: /pin/783415297723897325/
+                  - 'img "포함된 이미지: mini patisserie clay 🫶🏻" [ref=f28e614]'
+                - generic [ref=f28e619]:
+                  - heading [level=2] [ref=f28e625]:
+                    - link "mini patisserie clay 🫶🏻" [ref=f28e627] [cursor=pointer]:
+                      - /url: /pin/783415297723897325/
+                  - generic "추가 작업" [ref=f28e630]:
+                    - button "추가 작업" [ref=f28e631] [cursor=pointer]
+          - listitem [ref=f28e636]:
+            - group "핀 카드" [ref=f28e641]:
+              - generic [ref=f28e643]:
+                - 'link "오랜만에 나를 너무 설레게한 작업♥️🥐 - #폴리머클레이마그넷 핀 페이지" [ref=f28e645] [cursor=pointer]':
+                  - /url: /pin/492862752992163551/
+                  - img "포함된 이미지:" [ref=f28e655]
+                - generic "추가 작업" [ref=f28e664]:
+                  - button "추가 작업" [ref=f28e665] [cursor=pointer]
+          - listitem [ref=f28e670]:
+            - group "핀 카드" [ref=f28e675]:
+              - generic [ref=f28e677]:
+                - link "제목 없음 핀 페이지" [ref=f28e679] [cursor=pointer]:
+                  - /url: /pin/859483910184470351/
+                  - img "포함된 이미지:" [ref=f28e689]
+                - generic "추가 작업" [ref=f28e698]:
+                  - button "추가 작업" [ref=f28e699] [cursor=pointer]
+          - listitem [ref=f28e704]:
+            - group "핀 카드" [ref=f28e709]:
+              - generic [ref=f28e711]:
+                - link "Mini Christmas Cupcake | White Mold Translated into American English 핀 페이지" [ref=f28e713] [cursor=pointer]:
+                  - /url: /pin/870602171729187261/
+                  - 'img "포함된 이미지: Mini Christmas Cupcake | White Mold Translated into American English" [ref=f28e723]'
+                - generic [ref=f28e728]:
+                  - heading [level=2] [ref=f28e734]:
+                    - link "Mini Christmas Cupcake | White Mold Translated into American English" [ref=f28e736] [cursor=pointer]:
+                      - /url: /pin/870602171729187261/
+                  - generic "추가 작업" [ref=f28e739]:
+                    - button "추가 작업" [ref=f28e740] [cursor=pointer]
+          - listitem [ref=f28e745]:
+            - group "핀 카드" [ref=f28e750]:
+              - generic [ref=f28e752]:
+                - link "caitlynmeismer on LTK 핀 페이지" [ref=f28e754] [cursor=pointer]:
+                  - /url: /pin/28288303905525390/
+                  - 'img "포함된 이미지: caitlynmeismer on LTK" [ref=f28e764]'
+                - generic [ref=f28e769]:
+                  - heading [level=2] [ref=f28e775]:
+                    - link "caitlynmeismer on LTK" [ref=f28e777] [cursor=pointer]:
+                      - /url: /pin/28288303905525390/
+                  - generic "추가 작업" [ref=f28e780]:
+                    - button "추가 작업" [ref=f28e781] [cursor=pointer]
+          - listitem [ref=f28e786]:
+            - group "핀 카드" [ref=f28e791]:
+              - generic [ref=f28e793]:
+                - link "Handmade Polymer Clay Heart Shaped Cherry Cake Ornaments- Set of four 핀 페이지" [ref=f28e795] [cursor=pointer]:
+                  - /url: /pin/4605704771348900160/
+                  - 'img "포함된 이미지: Handmade Polymer Clay Heart Shaped Cherry Cake Ornaments- Set of four" [ref=f28e805]'
+                - generic [ref=f28e810]:
+                  - generic [ref=f28e811]:
+                    - heading [level=2] [ref=f28e816]:
+                      - link "Handmade Polymer Clay Heart Shaped Cherry Cake Ornaments- Set of four" [ref=f28e818] [cursor=pointer]:
+                        - /url: /pin/4605704771348900160/
+                    - link "Etsy" [ref=f28e821] [cursor=pointer]:
+                      - /url: /etsy/
+                      - generic "Etsy" [ref=f28e828]
+                  - generic "추가 작업" [ref=f28e831]:
+                    - button "추가 작업" [ref=f28e832] [cursor=pointer]
+          - listitem [ref=f28e837]:
+            - group "핀 카드" [ref=f28e842]:
+              - generic [ref=f28e844]:
+                - link "제목 없음 핀 페이지" [ref=f28e846] [cursor=pointer]:
+                  - /url: /pin/1103381977449574181/
+                  - img "포함된 이미지:" [ref=f28e856]
+                - generic "추가 작업" [ref=f28e865]:
+                  - button "추가 작업" [ref=f28e866] [cursor=pointer]
+          - listitem [ref=f28e871]:
+            - group "핀 카드" [ref=f28e876]:
+              - generic [ref=f28e878]:
+                - generic [ref=f28e879]:
+                  - link "제목 없음 핀 페이지" [ref=f28e880] [cursor=pointer]:
+                    - /url: /pin/1027383733772317379/
+                    - img "포함된 이미지:" [ref=f28e896]
+                  - generic: 0:15
+                - generic "추가 작업" [ref=f28e905]:
+                  - button "추가 작업" [ref=f28e906] [cursor=pointer]
+          - listitem [ref=f28e911]:
+            - group "핀 카드" [ref=f28e916]:
+              - generic [ref=f28e918]:
+                - link "Christmas Tree Cake Clay Handmade Ornament 핀 페이지" [ref=f28e920] [cursor=pointer]:
+                  - /url: /pin/4604649261700522880/
+                  - 'img "포함된 이미지: Christmas Tree Cake Clay Handmade Ornament" [ref=f28e930]'
+                - generic [ref=f28e935]:
+                  - generic [ref=f28e936]:
+                    - heading [level=2] [ref=f28e941]:
+                      - link "Christmas Tree Cake Clay Handmade Ornament" [ref=f28e943] [cursor=pointer]:
+                        - /url: /pin/4604649261700522880/
+                    - link "Etsy" [ref=f28e946] [cursor=pointer]:
+                      - /url: /etsy/
+                      - generic "Etsy" [ref=f28e953]
+                  - generic "추가 작업" [ref=f28e956]:
+                    - button "추가 작업" [ref=f28e957] [cursor=pointer]
+          - listitem [ref=f28e962]:
+            - group "핀 카드" [ref=f28e967]:
+              - generic [ref=f28e969]:
+                - link "제목 없음 핀 페이지" [ref=f28e971] [cursor=pointer]:
+                  - /url: /pin/637822366017266833/
+                  - img "포함된 이미지:" [ref=f28e981]
+                - generic "추가 작업" [ref=f28e990]:
+                  - button "추가 작업" [ref=f28e991] [cursor=pointer]
+          - listitem [ref=f28e996]:
+            - group "핀 카드" [ref=f28e1001]:
+              - generic [ref=f28e1003]:
+                - link "School Cake Christmas Ornament - Handmade Polymer Clay Tree Decoration, Cute Hanging Holiday Decor, Secret Santa Gift for Food Lovers 핀 페이지" [ref=f28e1005] [cursor=pointer]:
+                  - /url: /pin/4610137999242972928/
+                  - 'img "포함된 이미지: School Cake Christmas Ornament - Handmade Polymer Clay Tree Decoration, Cute Hanging Holiday Decor, Secret Santa Gift for Food Lovers" [ref=f28e1015]'
+                - generic [ref=f28e1020]:
+                  - generic [ref=f28e1021]:
+                    - heading [level=2] [ref=f28e1026]:
+                      - link "School Cake Christmas Ornament - Handmade Polymer Clay Tree Decoration, Cute Hanging Holiday Decor, Secret Santa Gift for Food Lovers" [ref=f28e1028] [cursor=pointer]:
+                        - /url: /pin/4610137999242972928/
+                    - link "Etsy" [ref=f28e1031] [cursor=pointer]:
+                      - /url: /etsy/
+                      - generic "Etsy" [ref=f28e1038]
+                  - generic "추가 작업" [ref=f28e1041]:
+                    - button "추가 작업" [ref=f28e1042] [cursor=pointer]
+          - listitem [ref=f28e1047]:
+            - group "핀 카드" [ref=f28e1052]:
+              - generic [ref=f28e1054]:
+                - link "Pink cake charm 핀 페이지" [ref=f28e1056] [cursor=pointer]:
+                  - /url: /pin/4607041772303405632/
+                  - 'img "포함된 이미지: Pink cake charm" [ref=f28e1066]'
+                - generic [ref=f28e1071]:
+                  - generic [ref=f28e1072]:
+                    - heading [level=2] [ref=f28e1077]:
+                      - link "Pink cake charm" [ref=f28e1079] [cursor=pointer]:
+                        - /url: /pin/4607041772303405632/
+                    - link "EtsyCA" [ref=f28e1082] [cursor=pointer]:
+                      - /url: /etsyca/
+                      - generic "EtsyCA" [ref=f28e1089]
+                  - generic "추가 작업" [ref=f28e1092]:
+                    - button "추가 작업" [ref=f28e1093] [cursor=pointer]
+          - listitem [ref=f28e1098]:
+            - group "핀 카드" [ref=f28e1103]:
+              - generic [ref=f28e1105]:
+                - 'link "Kawaii Birthday Cake Ornament: Handmade Clay Foodie Charm - Etsy UK 핀 페이지" [ref=f28e1107] [cursor=pointer]':
+                  - /url: /pin/75505731276387405/
+                  - 'img "포함된 이미지: Kawaii Birthday Cake Ornament: Handmade Clay Foodie Charm - Etsy UK" [ref=f28e1117]'
+                - generic [ref=f28e1122]:
+                  - heading [level=2] [ref=f28e1128]:
+                    - 'link "Kawaii Birthday Cake Ornament: Handmade Clay Foodie Charm - Etsy UK" [ref=f28e1130] [cursor=pointer]':
+                      - /url: /pin/75505731276387405/
+                  - generic "추가 작업" [ref=f28e1133]:
+                    - button "추가 작업" [ref=f28e1134] [cursor=pointer]
+          - listitem [ref=f28e1139]:
+            - group "핀 카드" [ref=f28e1144]:
+              - generic [ref=f28e1146]:
+                - generic [ref=f28e1147]:
+                  - link "7 Clever Clay Craft Tricks to Master Today for Stunning DIY Creations 핀 페이지" [ref=f28e1148] [cursor=pointer]:
+                    - /url: /pin/1091982240924700486/
+                    - 'img "포함된 내용: Unlock 7 clever clay craft tricks to elevate your DIY creations today. This guide blends practical techniques, texture tips, color mixing hacks, and durable finishing ideas to transform simple clay into stunning, professional-looking pieces. Perfect for beginners and seasoned makers seeking faster workflows, richer details, and long-lasting masterpieces. Discover game-changing steps that spark creativity and elevate your clay projects." [ref=f28e1164]'
+                  - generic: 0:15
+                - generic "추가 작업" [ref=f28e1173]:
+                  - button "추가 작업" [ref=f28e1174] [cursor=pointer]
+          - listitem [ref=f28e1179]:
+            - group "핀 카드" [ref=f28e1184]:
+              - generic [ref=f28e1186]:
+                - link "제목 없음 핀 페이지" [ref=f28e1188] [cursor=pointer]:
+                  - /url: /pin/284500901454432032/
+                  - img "포함된 이미지:" [ref=f28e1198]
+                - generic "추가 작업" [ref=f28e1207]:
+                  - button "추가 작업" [ref=f28e1208] [cursor=pointer]
+  - generic:
+    - contentinfo "꼬리말"

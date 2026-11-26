@@ -1,0 +1,37 @@
+- generic [ref=f111e4]:
+  - navigation [ref=f111e5]:
+    - generic [ref=f111e6]:
+      - generic [ref=f111e7]:
+        - link "Unsplash 홈" [ref=f111e8] [cursor=pointer]:
+          - /url: /ko
+          - img "Unsplash 홈" [ref=f111e9]
+        - link "사진" [ref=f111e11] [cursor=pointer]:
+          - /url: /ko
+        - link "일러스트" [ref=f111e14] [cursor=pointer]:
+          - /url: /ko/%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8
+      - generic [ref=f111e17]:
+        - button "탐색" [ref=f111e18] [cursor=pointer]
+        - button "컬렉션" [ref=f111e21] [cursor=pointer]
+        - button "다운로드 내역" [ref=f111e24] [cursor=pointer]
+      - button "북마크" [ref=f111e28] [cursor=pointer]
+    - generic [ref=f111e31]:
+      - link "로그인 / 가입" [ref=f111e32] [cursor=pointer]:
+        - /url: /ko/%EB%A1%9C%EA%B7%B8%EC%9D%B8?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EC%25B0%25BD%25EB%25AC%25B8%25EC%259D%25B4-%25EC%259E%2588%25EB%258A%2594-%25ED%2599%2594%25EB%25A0%25A4%25ED%2595%259C-%25EA%25B1%25B4%25EB%25AC%25BC%25EC%259D%2598-%25ED%2581%25B4%25EB%25A1%259C%25EC%25A6%2588%25EC%2597%2585-NgaBkWKOx7E
+      - button "언어" [ref=f111e35] [cursor=pointer]
+      - button "메뉴" [ref=f111e38] [cursor=pointer]
+  - generic [ref=f111e41]:
+    - navigation [ref=f111e43]:
+      - search "사이트 전체에서 이미지 찾기" [ref=f111e45]:
+        - button "Unsplash 검색" [ref=f111e46] [cursor=pointer]
+        - combobox [ref=f111e49]:
+          - searchbox "Unsplash 검색" [ref=f111e50]
+          - listbox
+        - button "시각적 검색" [ref=f111e52] [cursor=pointer]
+      - generic [ref=f111e55]:
+        - link "Unsplash+ 구독" [ref=f111e56] [cursor=pointer]:
+          - /url: /ko/%ED%94%8C%EB%9F%AC%EC%8A%A4
+        - link "로그인" [ref=f111e57] [cursor=pointer]:
+          - /url: /ko/%EB%A1%9C%EA%B7%B8%EC%9D%B8?referrer=%2Fko%2F%25EC%2582%25AC%25EC%25A7%2584%2F%25EC%25B0%25BD%25EB%25AC%25B8%25EC%259D%25B4-%25EC%259E%2588%25EB%258A%2594-%25ED%2599%2594%25EB%25A0%25A4%25ED%2595%259C-%25EA%25B1%25B4%25EB%25AC%25BC%25EC%259D%2598-%25ED%2581%25B4%25EB%25A1%259C%25EC%25A6%2588%25EC%2597%2585-NgaBkWKOx7E
+      - button "이미지 제출" [ref=f111e59] [cursor=pointer]
+    - generic:
+      - region "Notifications"

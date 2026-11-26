@@ -1,0 +1,293 @@
+- generic [ref=f55e4]:
+  - banner:
+    - link "콘텐츠로 건너뛰기":
+      - /url: "#"
+    - generic [ref=f55e13]:
+      - generic [ref=f55e15]:
+        - generic [ref=f55e16]:
+          - combobox "검색" [ref=f55e18]: pixel heart resin charm
+          - generic [ref=f55e19]:
+            - button "검색 입력 삭제" [ref=f55e23] [cursor=pointer]
+            - generic "이미지 업로드" [ref=f55e30]:
+              - button "Pinterest 렌즈" [ref=f55e31] [cursor=pointer]
+        - button "모든 핀 드롭다운" [ref=f55e38] [cursor=pointer]:
+          - generic [ref=f55e40]:
+            - generic [ref=f55e41]: 모든 핀
+            - img "드롭다운" [ref=f55e43]
+      - link "내 프로필" [ref=f55e49] [cursor=pointer]:
+        - /url: /wjsgown135/
+        - img [ref=f55e56]:
+          - generic [ref=f55e57]: 전
+      - button "계정" [ref=f55e61] [cursor=pointer]
+  - navigation [ref=f55e66]:
+    - generic [ref=f55e68]:
+      - generic [ref=f55e69]:
+        - generic "홈" [ref=f55e73]:
+          - link "홈" [ref=f55e74] [cursor=pointer]:
+            - /url: /
+        - generic "홈" [ref=f55e81]:
+          - link "홈" [ref=f55e82] [cursor=pointer]:
+            - /url: /
+        - generic "내 보드" [ref=f55e89]:
+          - link "내 보드" [ref=f55e90] [cursor=pointer]:
+            - /url: /wjsgown135/
+        - generic "만들기" [ref=f55e97]:
+          - button "만들기" [ref=f55e98] [cursor=pointer]
+        - generic "메시지" [ref=f55e110]:
+          - button "메시지" [ref=f55e111] [cursor=pointer]
+      - generic "설정 및 지원" [ref=f55e120]:
+        - button "설정 및 지원" [ref=f55e121] [cursor=pointer]
+  - main [ref=f55e126]:
+    - generic [ref=f55e129]:
+      - heading "검색 결과 페이지" [level=1] [ref=f55e131]
+      - region "필터 및 세분화 검색" [ref=f55e135]:
+        - button "필터 표시" [ref=f55e144] [cursor=pointer]
+      - generic [ref=f55e155]:
+        - generic [ref=f55e156]: pixel heart resin charm 검색 결과를 추가로 불러오는 중
+        - list [ref=f55e161]:
+          - listitem [ref=f55e162]:
+            - group "핀 카드" [ref=f55e167]:
+              - generic [ref=f55e169]:
+                - link "Pixel Heart Planner Charm | Glitter Resin Pendant Keychain | Diary, Journal & Pencil Case Accessory | Cute Kawaii Gamer Gift 핀 페이지" [ref=f55e171] [cursor=pointer]:
+                  - /url: /pin/4608589928191062912/
+                  - 'img "포함된 이미지: Pixel Heart Planner Charm | Glitter Resin Pendant Keychain | Diary, Journal & Pencil Case Accessory | Cute Kawaii Gamer Gift" [ref=f55e181]'
+                - generic [ref=f55e186]:
+                  - generic [ref=f55e187]:
+                    - heading [level=2] [ref=f55e192]:
+                      - link "Pixel Heart Planner Charm | Glitter Resin Pendant Keychain | Diary, Journal & Pencil Case Accessory | Cute Kawaii Gamer Gift" [ref=f55e194] [cursor=pointer]:
+                        - /url: /pin/4608589928191062912/
+                    - link "EtsyUK" [ref=f55e197] [cursor=pointer]:
+                      - /url: /etsy_UK/
+                      - generic "EtsyUK" [ref=f55e204]
+                  - generic "추가 작업" [ref=f55e207]:
+                    - button "추가 작업" [ref=f55e208] [cursor=pointer]
+          - listitem [ref=f55e213]:
+            - group "핀 카드" [ref=f55e218]:
+              - generic [ref=f55e220]:
+                - link "temu.com" [ref=f55e224] [cursor=pointer]:
+                  - /url: https://www.temu.com/ul/kuiper/un3.html?subj=dpa-un&_bg_fs=1&_p_jump_id=1082&_x_vst_scene=adg&goods_id=601099524428956&adg_ctx=a-742b4fb3~c-2998e59a&_p_rfs=1&_x_ads_channel=pinterest&_x_ads_creative_id=4260608657129&_x_ads_id=2680082645523&_x_ads_set=626753445840&_x_ads_sub_channel=shopping&_x_ns_catalog_id=1531572374380&_x_ns_creative=4260608657129&_x_ns_gid=601099524428956&_x_ns_product_id=17592250906567&_x_ns_prz_type=101&locale_override=185~~KRW&utm_campaign=626753445840&utm_medium=PaidSocial&utm_source=Pinterest&utm_content=2680082645523&pp=0
+                  - 'img "포함된 이미지: Temu | 50개 8mm 중간 구멍 다섯잎초" [ref=f55e235]'
+                - generic [ref=f55e239]:
+                  - generic [ref=f55e240]:
+                    - heading [level=2] [ref=f55e245]:
+                      - link "Temu | 50개 8mm 중간 구멍 다섯잎초 파티트 펜던트 무지개빛 멀티컬러 비즈 주얼리 제작 유리 비즈 귀걸이 팔찌 목걸이 네일 아트 추가" [ref=f55e249] [cursor=pointer]:
+                        - /url: https://www.temu.com/ul/kuiper/un3.html?subj=dpa-un&_bg_fs=1&_p_jump_id=1082&_x_vst_scene=adg&goods_id=601099524428956&adg_ctx=a-742b4fb3~c-2998e59a&_p_rfs=1&_x_ads_channel=pinterest&_x_ads_creative_id=4260608657129&_x_ads_id=2680082645523&_x_ads_set=626753445840&_x_ads_sub_channel=shopping&_x_ns_catalog_id=1531572374380&_x_ns_creative=4260608657129&_x_ns_gid=601099524428956&_x_ns_product_id=17592250906567&_x_ns_prz_type=101&locale_override=185~~KRW&utm_campaign=626753445840&utm_medium=PaidSocial&utm_source=Pinterest&utm_content=2680082645523&pp=0
+                    - link "Temu_Korea 후원 핀" [ref=f55e253] [cursor=pointer]:
+                      - /url: /ads_fb40/
+                      - generic [ref=f55e255]:
+                        - generic [ref=f55e256]: Temu_Korea
+                        - generic [ref=f55e257]: 후원 핀
+                  - generic "추가 작업" [ref=f55e265]:
+                    - button "추가 작업" [ref=f55e266] [cursor=pointer]
+          - listitem [ref=f55e271]:
+            - group "핀 카드" [ref=f55e276]:
+              - generic [ref=f55e278]:
+                - link "Resin Pixel Heart Charm - Kawaii Gamer Jewelry 핀 페이지" [ref=f55e280] [cursor=pointer]:
+                  - /url: /pin/4609082491895433600/
+                  - 'img "포함된 이미지: Resin Pixel Heart Charm - Kawaii Gamer Jewelry" [ref=f55e290]'
+                - generic [ref=f55e295]:
+                  - generic [ref=f55e296]:
+                    - heading [level=2] [ref=f55e301]:
+                      - link "Resin Pixel Heart Charm - Kawaii Gamer Jewelry" [ref=f55e303] [cursor=pointer]:
+                        - /url: /pin/4609082491895433600/
+                    - link "Etsy" [ref=f55e306] [cursor=pointer]:
+                      - /url: /etsy/
+                      - generic "Etsy" [ref=f55e313]
+                  - generic "추가 작업" [ref=f55e316]:
+                    - button "추가 작업" [ref=f55e317] [cursor=pointer]
+          - listitem [ref=f55e322]:
+            - group "핀 카드" [ref=f55e327]:
+              - generic [ref=f55e329]:
+                - link "Handmade Resin Pixel Heart Keychain Cute Charm Keyring Gift Gummy Bear Simple 핀 페이지" [ref=f55e331] [cursor=pointer]:
+                  - /url: /pin/4609012125250115136/
+                  - 'img "포함된 이미지: Handmade Resin Pixel Heart Keychain Cute Charm Keyring Gift Gummy Bear Simple" [ref=f55e341]'
+                - generic [ref=f55e346]:
+                  - generic [ref=f55e347]:
+                    - heading [level=2] [ref=f55e352]:
+                      - link "Handmade Resin Pixel Heart Keychain Cute Charm Keyring Gift Gummy Bear Simple" [ref=f55e354] [cursor=pointer]:
+                        - /url: /pin/4609012125250115136/
+                    - link "eBay UK" [ref=f55e357] [cursor=pointer]:
+                      - /url: /ebaycouk/
+                      - generic "eBay UK" [ref=f55e364]
+                  - generic "추가 작업" [ref=f55e367]:
+                    - button "추가 작업" [ref=f55e368] [cursor=pointer]
+          - listitem [ref=f55e373]:
+            - group "핀 카드" [ref=f55e378]:
+              - generic [ref=f55e380]:
+                - link "Couples Minecraft HEART Key Ring 2 Gold Sparkle Pixel Heart Key Chain by Claudia's Crochet Creations - Etsy Canada 핀 페이지" [ref=f55e382] [cursor=pointer]:
+                  - /url: /pin/394698354851039032/
+                  - 'img "포함된 이미지: Couples Minecraft HEART Key Ring 2 Gold Sparkle Pixel Heart Key Chain by Claudia''s Crochet Creations - Etsy Canada" [ref=f55e392]'
+                - generic [ref=f55e397]:
+                  - generic [ref=f55e398]:
+                    - heading [level=2] [ref=f55e403]:
+                      - link "Couples Minecraft HEART Key Ring 2 Gold Sparkle Pixel Heart Key Chain by Claudia's Crochet Creations - Etsy Canada" [ref=f55e405] [cursor=pointer]:
+                        - /url: /pin/394698354851039032/
+                    - link "ClaudiasCrochetCreations" [ref=f55e408] [cursor=pointer]:
+                      - /url: /claudiascrochet/
+                      - generic "ClaudiasCrochetCreations" [ref=f55e415]
+                  - generic "추가 작업" [ref=f55e418]:
+                    - button "추가 작업" [ref=f55e419] [cursor=pointer]
+          - listitem [ref=f55e424]:
+            - group "핀 카드" [ref=f55e429]:
+              - generic [ref=f55e431]:
+                - link "temu.com" [ref=f55e435] [cursor=pointer]:
+                  - /url: https://www.temu.com/ul/kuiper/un3.html?subj=dpa-un&_bg_fs=1&_p_jump_id=1082&_x_vst_scene=adg&goods_id=605511130961808&adg_ctx=a-cf365d99~c-0a36a879&_p_rfs=1&_x_ads_channel=pinterest&_x_ads_creative_id=4260608657129&_x_ads_id=2680082645523&_x_ads_set=626753445840&_x_ads_sub_channel=shopping&_x_ns_catalog_id=1531572374380&_x_ns_creative=4260608657129&_x_ns_gid=605511130961808&_x_ns_product_id=97932837657080&_x_ns_prz_type=101&locale_override=185~~KRW&utm_campaign=626753445840&utm_medium=PaidSocial&utm_source=Pinterest&utm_content=2680082645523&pp=0
+                  - 'img "포함된 이미지: Temu | 레진 캐스팅 몰드 레진 캐스팅" [ref=f55e446]'
+                - generic [ref=f55e450]:
+                  - generic [ref=f55e451]:
+                    - heading [level=2] [ref=f55e456]:
+                      - link "Temu | 레진 캐스팅 몰드 레진 캐스팅 몰드 실리콘 몰드 추가 레진 키체인 실리콘 몰드 레진 몰드 레진 몰드 레진 몰드 레진 몰드" [ref=f55e460] [cursor=pointer]:
+                        - /url: https://www.temu.com/ul/kuiper/un3.html?subj=dpa-un&_bg_fs=1&_p_jump_id=1082&_x_vst_scene=adg&goods_id=605511130961808&adg_ctx=a-cf365d99~c-0a36a879&_p_rfs=1&_x_ads_channel=pinterest&_x_ads_creative_id=4260608657129&_x_ads_id=2680082645523&_x_ads_set=626753445840&_x_ads_sub_channel=shopping&_x_ns_catalog_id=1531572374380&_x_ns_creative=4260608657129&_x_ns_gid=605511130961808&_x_ns_product_id=97932837657080&_x_ns_prz_type=101&locale_override=185~~KRW&utm_campaign=626753445840&utm_medium=PaidSocial&utm_source=Pinterest&utm_content=2680082645523&pp=0
+                    - link "Temu_Korea 후원 핀" [ref=f55e464] [cursor=pointer]:
+                      - /url: /ads_fb40/
+                      - generic [ref=f55e466]:
+                        - generic [ref=f55e467]: Temu_Korea
+                        - generic [ref=f55e468]: 후원 핀
+                  - generic "추가 작업" [ref=f55e476]:
+                    - button "추가 작업" [ref=f55e477] [cursor=pointer]
+          - listitem [ref=f55e482]:
+            - group "핀 카드" [ref=f55e487]:
+              - generic [ref=f55e489]:
+                - link "Heart Handmade Epoxy Resin Necklace, Pixel, Blue 핀 페이지" [ref=f55e491] [cursor=pointer]:
+                  - /url: /pin/4603593727523598912/
+                  - 'img "포함된 이미지: Heart Handmade Epoxy Resin Necklace, Pixel, Blue" [ref=f55e501]'
+                - generic [ref=f55e506]:
+                  - generic [ref=f55e507]:
+                    - heading [level=2] [ref=f55e512]:
+                      - link "Heart Handmade Epoxy Resin Necklace, Pixel, Blue" [ref=f55e514] [cursor=pointer]:
+                        - /url: /pin/4603593727523598912/
+                    - link "Etsy" [ref=f55e517] [cursor=pointer]:
+                      - /url: /etsy/
+                      - generic "Etsy" [ref=f55e524]
+                  - generic "추가 작업" [ref=f55e527]:
+                    - button "추가 작업" [ref=f55e528] [cursor=pointer]
+          - listitem [ref=f55e533]:
+            - group "핀 카드" [ref=f55e538]:
+              - generic [ref=f55e540]:
+                - link "Pixel Heart Necklace | Glitter Resin Pendant | Handmade Silver Plated Chain | Cute Kawaii Jewellery | Gift for Teens 핀 페이지" [ref=f55e542] [cursor=pointer]:
+                  - /url: /pin/815573814751783174/
+                  - 'img "포함된 이미지: Pixel Heart Necklace | Glitter Resin Pendant | Handmade Silver Plated Chain | Cute Kawaii Jewellery | Gift for Teens" [ref=f55e552]'
+                - generic [ref=f55e557]:
+                  - generic [ref=f55e558]:
+                    - heading [level=2] [ref=f55e563]:
+                      - link "Pixel Heart Necklace | Glitter Resin Pendant | Handmade Silver Plated Chain | Cute Kawaii Jewellery | Gift for Teens" [ref=f55e565] [cursor=pointer]:
+                        - /url: /pin/815573814751783174/
+                    - link "EtsyUK" [ref=f55e568] [cursor=pointer]:
+                      - /url: /etsy_UK/
+                      - generic "EtsyUK" [ref=f55e575]
+                  - generic "추가 작업" [ref=f55e578]:
+                    - button "추가 작업" [ref=f55e579] [cursor=pointer]
+          - listitem [ref=f55e584]:
+            - group "핀 카드" [ref=f55e589]:
+              - generic [ref=f55e591]:
+                - link "temu.com" [ref=f55e595] [cursor=pointer]:
+                  - /url: https://www.temu.com/ul/kuiper/un3.html?subj=dpa-un&_bg_fs=1&_p_jump_id=1082&_x_vst_scene=adg&goods_id=601100160012629&adg_ctx=a-72cc7d29~c-9b2d4bc5&_p_rfs=1&_x_ads_channel=pinterest&_x_ads_creative_id=4260608657129&_x_ads_id=2680082645523&_x_ads_set=626753445840&_x_ads_sub_channel=shopping&_x_ns_catalog_id=1531572374380&_x_ns_creative=4260608657129&_x_ns_gid=601100160012629&_x_ns_product_id=17594998025398&_x_ns_prz_type=101&locale_override=185~~KRW&utm_campaign=626753445840&utm_medium=PaidSocial&utm_source=Pinterest&utm_content=2680082645523&pp=0
+                  - 'img "포함된 이미지: Temu | 1개 인스 스타일 딸기 천사 날개" [ref=f55e606]'
+                - generic [ref=f55e610]:
+                  - generic [ref=f55e611]:
+                    - heading [level=2] [ref=f55e616]:
+                      - link "Temu | 1개 인스 스타일 딸기 천사 날개 돌고래 별 아크릴 한국식 열쇠 고리 통증 커버 버클" [ref=f55e620] [cursor=pointer]:
+                        - /url: https://www.temu.com/ul/kuiper/un3.html?subj=dpa-un&_bg_fs=1&_p_jump_id=1082&_x_vst_scene=adg&goods_id=601100160012629&adg_ctx=a-72cc7d29~c-9b2d4bc5&_p_rfs=1&_x_ads_channel=pinterest&_x_ads_creative_id=4260608657129&_x_ads_id=2680082645523&_x_ads_set=626753445840&_x_ads_sub_channel=shopping&_x_ns_catalog_id=1531572374380&_x_ns_creative=4260608657129&_x_ns_gid=601100160012629&_x_ns_product_id=17594998025398&_x_ns_prz_type=101&locale_override=185~~KRW&utm_campaign=626753445840&utm_medium=PaidSocial&utm_source=Pinterest&utm_content=2680082645523&pp=0
+                    - link "Temu_Korea 후원 핀" [ref=f55e624] [cursor=pointer]:
+                      - /url: /ads_fb40/
+                      - generic [ref=f55e626]:
+                        - generic [ref=f55e627]: Temu_Korea
+                        - generic [ref=f55e628]: 후원 핀
+                  - generic "추가 작업" [ref=f55e636]:
+                    - button "추가 작업" [ref=f55e637] [cursor=pointer]
+          - listitem [ref=f55e642]:
+            - group "핀 카드" [ref=f55e647]:
+              - generic [ref=f55e649]:
+                - link "제목 없음 핀 페이지" [ref=f55e651] [cursor=pointer]:
+                  - /url: /pin/1021332021751664978/
+                  - img "포함된 이미지:" [ref=f55e661]
+                - generic "추가 작업" [ref=f55e670]:
+                  - button "추가 작업" [ref=f55e671] [cursor=pointer]
+          - listitem [ref=f55e676]:
+            - group "핀 카드" [ref=f55e681]:
+              - generic [ref=f55e683]:
+                - link "제목 없음 핀 페이지" [ref=f55e685] [cursor=pointer]:
+                  - /url: /pin/51228514492000852/
+                  - img "포함된 이미지:" [ref=f55e695]
+                - generic "추가 작업" [ref=f55e704]:
+                  - button "추가 작업" [ref=f55e705] [cursor=pointer]
+          - listitem [ref=f55e710]:
+            - group "핀 카드" [ref=f55e715]:
+              - generic [ref=f55e717]:
+                - link "Pixel Heart Glitter Resin Keychains DIY - Resin Crafts Blog 핀 페이지" [ref=f55e719] [cursor=pointer]:
+                  - /url: /pin/799881583817919740/
+                  - 'img "포함된 이미지: Pixel Heart Glitter Resin Keychains DIY - Resin Crafts Blog" [ref=f55e729]'
+                - generic [ref=f55e734]:
+                  - heading [level=2] [ref=f55e740]:
+                    - link "Pixel Heart Glitter Resin Keychains DIY - Resin Crafts Blog" [ref=f55e742] [cursor=pointer]:
+                      - /url: /pin/799881583817919740/
+                  - generic "추가 작업" [ref=f55e745]:
+                    - button "추가 작업" [ref=f55e746] [cursor=pointer]
+          - listitem [ref=f55e751]:
+            - group "핀 카드" [ref=f55e756]:
+              - generic [ref=f55e758]:
+                - link "Women's & Men's Clothing, Shop Online Fashion 핀 페이지" [ref=f55e760] [cursor=pointer]:
+                  - /url: /pin/447263806763013075/
+                  - 'img "포함된 이미지: Women''s & Men''s Clothing, Shop Online Fashion" [ref=f55e770]'
+                - generic [ref=f55e775]:
+                  - generic [ref=f55e776]:
+                    - heading [level=2] [ref=f55e781]:
+                      - link "Women's & Men's Clothing, Shop Online Fashion" [ref=f55e783] [cursor=pointer]:
+                        - /url: /pin/447263806763013075/
+                    - link "SHEIN" [ref=f55e786] [cursor=pointer]:
+                      - /url: /SHEINofficial/
+                      - generic "SHEIN" [ref=f55e793]
+                  - generic "추가 작업" [ref=f55e796]:
+                    - button "추가 작업" [ref=f55e797] [cursor=pointer]
+          - listitem [ref=f55e802]:
+            - group "핀 카드" [ref=f55e807]:
+              - generic [ref=f55e809]:
+                - link "Heart Handmade Epoxy Resin Necklace, Pixel, Black Chunky Glitter 핀 페이지" [ref=f55e811] [cursor=pointer]:
+                  - /url: /pin/4610208389803271744/
+                  - 'img "포함된 이미지: Heart Handmade Epoxy Resin Necklace, Pixel, Black Chunky Glitter" [ref=f55e821]'
+                - generic [ref=f55e826]:
+                  - generic [ref=f55e827]:
+                    - heading [level=2] [ref=f55e832]:
+                      - link "Heart Handmade Epoxy Resin Necklace, Pixel, Black Chunky Glitter" [ref=f55e834] [cursor=pointer]:
+                        - /url: /pin/4610208389803271744/
+                    - link "Etsy" [ref=f55e837] [cursor=pointer]:
+                      - /url: /etsy/
+                      - generic "Etsy" [ref=f55e844]
+                  - generic "추가 작업" [ref=f55e847]:
+                    - button "추가 작업" [ref=f55e848] [cursor=pointer]
+          - listitem [ref=f55e853]:
+            - group "핀 카드" [ref=f55e858]:
+              - generic [ref=f55e860]:
+                - link "Heart Handmade Epoxy Resin Necklace, Pixel, Black Chunky Glitter 핀 페이지" [ref=f55e862] [cursor=pointer]:
+                  - /url: /pin/4598175305445540928/
+                  - 'img "포함된 이미지: Heart Handmade Epoxy Resin Necklace, Pixel, Black Chunky Glitter" [ref=f55e872]'
+                - generic [ref=f55e877]:
+                  - generic [ref=f55e878]:
+                    - heading [level=2] [ref=f55e883]:
+                      - link "Heart Handmade Epoxy Resin Necklace, Pixel, Black Chunky Glitter" [ref=f55e885] [cursor=pointer]:
+                        - /url: /pin/4598175305445540928/
+                    - link "EtsyUK" [ref=f55e888] [cursor=pointer]:
+                      - /url: /etsy_UK/
+                      - generic "EtsyUK" [ref=f55e895]
+                  - generic "추가 작업" [ref=f55e898]:
+                    - button "추가 작업" [ref=f55e899] [cursor=pointer]
+          - listitem [ref=f55e904]:
+            - group "핀 카드" [ref=f55e909]:
+              - generic [ref=f55e911]:
+                - link "❤️ 핀 페이지" [ref=f55e913] [cursor=pointer]:
+                  - /url: /pin/1112318807976596640/
+                  - 'img "포함된 이미지: ❤️" [ref=f55e923]'
+                - generic [ref=f55e928]:
+                  - heading [level=2] [ref=f55e934]:
+                    - link "❤️" [ref=f55e936] [cursor=pointer]:
+                      - /url: /pin/1112318807976596640/
+                  - generic "추가 작업" [ref=f55e939]:
+                    - button "추가 작업" [ref=f55e940] [cursor=pointer]
+          - listitem [ref=f55e945]
+          - listitem [ref=f55e949]
+          - listitem [ref=f55e953]
+          - listitem [ref=f55e957]
+          - listitem [ref=f55e961]
+          - listitem [ref=f55e965]
+          - listitem [ref=f55e969]
+          - listitem [ref=f55e973]

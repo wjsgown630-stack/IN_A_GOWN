@@ -1,0 +1,3 @@
+[    2200ms] [LOG] %cmetric: color:gray {name: TTFB, entries: Array(1), value: 1517.5, rating: needs-improvement, delta: 1517.5} @ https://unsplash.com/a/ko-KR/d7.d81771d88b.js:5
+[    2200ms] [LOG] %cusr: color:gray {locale: ko-KR} @ https://unsplash.com/a/ko-KR/d7.d81771d88b.js:5
+[    2201ms] [LOG] %croute_data: color:gray Asset @ https://unsplash.com/a/ko-KR/d7.d81771d88b.js:5
